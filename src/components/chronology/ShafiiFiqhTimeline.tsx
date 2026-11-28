@@ -59,11 +59,12 @@ export function ShafiiFiqhTimeline() {
 
   return <div className="epoch-explorer shafii-chronology">
     <div className="period-views" role="group" aria-label="Содержимое подборки шафиитского фикха">
-      <button type="button" aria-pressed={view === "events"} aria-controls={panelId} onClick={() => setView("events")}>Этапы <span>{shafiiPeriods.length}</span></button>
+      <button type="button" aria-pressed={view === "events"} aria-controls={panelId} onClick={() => setView("events")}>События <span>{shafiiPeriods.length}</span></button>
       <button type="button" aria-pressed={view === "people"} aria-controls={panelId} onClick={() => setView("people")}>Личности <span>{shafiiScholars.length}</span></button>
       <button type="button" aria-pressed={view === "books"} aria-controls={panelId} onClick={() => setView("books")}>Книги <span>{shafiiBooks.length}</span></button>
     </div>
     {view === "events" ? <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline shafii-periods-timeline">
+      <p className="epoch-timeline__note">В справочнике выделены четыре периода развития шафиитской школы.</p>
       <ol className="epoch-timeline__list">
         {shafiiPeriods.map(period => <li className="epoch-timeline__row" key={period.id}>
           <div className="epoch-timeline__date"><DateLabel date={{ hijri: period.date, gregorian: "" }} label="Период" /></div>
@@ -94,12 +95,11 @@ export function ShafiiFiqhTimeline() {
     </div> : <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline shafii-books-timeline">
       <ol className="epoch-timeline__list">
         {shafiiBooks.map(book => <li className="epoch-timeline__row" key={`${book.author}-${book.title}`}>
-          <div className="epoch-timeline__date"><DateLabel date={{ hijri: `${book.authorDeathYear} г. х.`, gregorian: "" }} label="Год смерти автора" /></div>
+          <div className="epoch-timeline__date">{book.knownDate ? <DateLabel date={{ hijri: book.knownDate, gregorian: "" }} label="Известна с" /> : <span>Дата неизвестна</span>}</div>
           <div className="epoch-timeline__entry"><TimelineIcon book />
             <article className="shafii-book">
               <h3>{book.title}</h3>
               <p className="shafii-book__author">{book.authorName}</p>
-              {book.source && <p className="shafii-scholar-source"><a href={book.source} target="_blank" rel="noreferrer">Источник: Islamweb</a></p>}
             </article>
           </div>
         </li>)}
