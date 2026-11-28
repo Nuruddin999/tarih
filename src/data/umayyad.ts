@@ -4221,17 +4221,22 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Смерть Мухаммада ибн Али и переход руководства призывом к Ибрахиму",
     "description": "В 125 г. х. Мухаммад ибн Али умер, поручив сыну Ибрахиму продолжить руководство аббасидским призывом.",
     "periodId": "umayyad",
-    "start": { "hijri": "125 г. х.", "gregorian": "ок. 742–743 гг." },
+    "start": {
+      "hijri": "125 г. х.",
+      "gregorian": "ок. 742–743 гг."
+    },
     "sortOrder": 2545,
     "participants": [],
-    "sources": [      {
+    "sources": [
+      {
         "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
         "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
         "volume": "1",
         "chapter": "Аббасидское движение в Мерве",
         "page": "241",
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
-      }]
+      }
+    ]
   },
   {
     "id": "umayyad-hisham-death",
@@ -4507,44 +4512,54 @@ export const umayyadEvents: HistoricalEvent[] = [
       "hijri": "128 г. х.",
       "gregorian": "ок. 745–746 гг."
     }
-  }
-];
-
-export const boundaryScholarEvents: HistoricalEvent[] = [
+  },
   {
     "id": "umayyad-ibrahim-sends-abu-muslim",
     "title": "Ибрахим направляет Абу Муслима в Хорасан",
     "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
     "periodId": "umayyad",
-    "start": { "hijri": "128 г. х.", "gregorian": "ок. 745–746 гг." },
+    "start": {
+      "hijri": "128 г. х.",
+      "gregorian": "ок. 745–746 гг."
+    },
     "sortOrder": 2600,
     "participants": [],
-    "sources": [      {
+    "sources": [
+      {
         "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
         "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
         "volume": "1",
         "chapter": "Аббасидское движение в Мерве",
         "page": "241",
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
-      }]
+      }
+    ]
   },
   {
     "id": "umayyad-abu-muslim-public-call-merv",
     "title": "Абу Муслим открыто провозглашает призыв в Мерве",
     "description": "В 129 г. х., получив письмо Ибрахима с указанием открыто провозгласить аббасидский призыв, Абу Муслим сделал это в Мерве. В день Ид аль-Фитр он провёл праздничную молитву.",
     "periodId": "umayyad",
-    "start": { "hijri": "129 г. х.", "gregorian": "ок. 746–747 гг." },
+    "start": {
+      "hijri": "129 г. х.",
+      "gregorian": "ок. 746–747 гг."
+    },
     "sortOrder": 2610,
     "participants": [],
-    "sources": [      {
+    "sources": [
+      {
         "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
         "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
         "volume": "1",
         "chapter": "Аббасидское движение в Мерве",
         "page": "241",
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
-      }]
+      }
+    ]
   },
+];
+
+export const boundaryScholarEvents: HistoricalEvent[] = [
   {
     "id": "boundary-shaybani-birth",
     "title": "Рождение Мухаммада ибн аль-Хасана аш-Шайбани",
