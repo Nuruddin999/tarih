@@ -1149,6 +1149,9 @@ export const umayyadPeriod: HistoricalPeriod = {
     "hijri": "41–132 г. х.",
     "gregorian": "661–750 гг."
   },
+  "eventFilters": [
+    { "id": "abbasid-revolt", "label": "Восстание Аббасидов" }
+  ],
   "groups": [
     {
       "id": "umayyad-people",
@@ -3720,6 +3723,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Абу Хашим призывает Мухаммада ибн Али выступить против Омейядов",
     "description": "В аль-Хумайме Абу Хашим, потомок Али, призвал Мухаммада ибн Али, главу рода Аббасидов, выступить против Омейядов.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "99 г. х.",
       "gregorian": "ок. 717–718 гг."
@@ -3748,6 +3752,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Создание тайной сети аббасидского призыва",
     "description": "После эпизода в аль-Хумайме Мухаммад ибн Али начал организовывать тайное движение: его центрами стали Куфа и Хорасан, связанные с аль-Хумаймой сетью проповедников. Д‘аи передавали сведения под видом торговцев и паломников.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "После 99 г. х.",
       "gregorian": "—"
@@ -4099,6 +4104,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Разгром ранней сети и гибель Абу Каримы ас-Сарраджа",
     "description": "Когда аббасидский призыв начал распространяться в Хорасане, наместник Асад ибн Абдаллах аль-Касри схватил Абу Кариму ас-Сарраджа и его сторонников. В 107 г. х. их убили.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "107 г. х.",
       "gregorian": "ок. 725–726 гг."
@@ -4266,6 +4272,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Разоблачение и гибель Хаддаша в Хорасане",
     "description": "Хаддаш (Аммар ибн Язид), назначенный проповедником аббасидского призыва в Хорасане, открыто проявил неверие и был разоблачён. В 118 г. х. его убил Асад ибн Абдаллах. Его действия подорвали доверие людей к аббасидскому призыву.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "118 г. х.",
       "gregorian": "ок. 736–737 гг."
@@ -4288,6 +4295,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Восстание Зейда ибн Али осложняет деятельность аббасидского призыва",
     "description": "Восстание Зейда ибн Али в Куфе стало новым препятствием для аббасидского призыва. Книга отмечает, что после этих событий движение смогло вернуться к прежней деятельности.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "122 г. х.",
       "gregorian": "ок. 740–741 гг."
@@ -4364,6 +4372,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Смерть Мухаммада ибн Али и переход руководства призывом к Ибрахиму",
     "description": "В 125 г. х. Мухаммад ибн Али умер, поручив сыну Ибрахиму продолжить руководство аббасидским призывом.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "125 г. х.",
       "gregorian": "ок. 742–743 гг."
@@ -4607,6 +4616,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Ибрахим направляет Абу Муслима в Хорасан",
     "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "128 г. х.",
       "gregorian": "ок. 745–746 гг."
@@ -4629,6 +4639,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Абу Муслим открыто провозглашает призыв в Мерве",
     "description": "В 129 г. х., получив письмо Ибрахима с указанием открыто провозгласить аббасидский призыв, Абу Муслим сделал это в Мерве. В день Ид аль-Фитр он провёл праздничную молитву.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "129 г. х.",
       "gregorian": "ок. 746–747 гг."
@@ -4651,6 +4662,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Первое вооружённое столкновение аббасидского движения с Омейядами",
     "description": "Отряд Абу Муслима под командованием Малика ибн аль-Хайсама разбил силы, посланные Насром ибн Сайяром. Это стало первым вооружённым столкновением аббасидского движения с Омейядами.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "ок. 130 г. х.",
       "gregorian": "ок. 747–748 гг."
@@ -4678,6 +4690,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Бегство Насра ибн Сайяра и переход Хорасана к Абу Муслиму",
     "description": "К 131 г. х. Абу Муслим укрепился в Хорасане, а Наср ибн Сайяр бежал. Вскоре Наср умер, и Хорасан перешёл под контроль Абу Муслима.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "131 г. х.",
       "gregorian": "ок. 748–749 гг."
@@ -4709,6 +4722,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Победа над войсками Ирака и поход на Куфу",
     "description": "В 132 г. х. войско Аббасидов под командованием Кахтабы ибн Шабиба после продвижения из Хорасана через земли Ирана перешло Евфрат, разбило силы Ибн Хубайры и направилось к Куфе. В Куфе Мухаммад ибн Халид аль-Касри выступил в поддержку Аббасидов.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "132 г. х.",
       "gregorian": "ок. 749–750 гг."
@@ -4735,6 +4749,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Гибель Ибрахима ибн Мухаммада и назначение Абдаллаха преемником",
     "description": "В 132 г. х. Ибрахим ибн Мухаммад умер в заключении у Марвана ибн Мухаммада. Перед смертью он назначил руководителем движения своего брата Абдаллаха, будущего халифа ас-Саффаха.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "132 г. х.",
       "gregorian": "ок. 749–750 гг."
@@ -4757,6 +4772,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Битва при Забе: поражение Марвана II",
     "description": "В Джумада II 132 г. х. войска Абдаллаха ибн Али, дяди ас-Саффаха, нанесли решающее поражение армии Марвана II у реки Заб. После этой битвы власть Омейядов в центре халифата рухнула.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "Джумада II 132 г. х.",
       "gregorian": "ок. 749–750 гг."
@@ -4780,6 +4796,7 @@ export const umayyadEvents: HistoricalEvent[] = [
     "title": "Бегство и гибель Марвана II",
     "description": "После поражения при Забе Марван II бежал через Сирию в Египет. В 132 г. х. его настигли и убили в Бусире; с его гибелью Омейядский халифат пал.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
       "hijri": "132 г. х.",
       "gregorian": "ок. 749–750 гг."
