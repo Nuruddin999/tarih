@@ -3715,7 +3715,6 @@ export const umayyadEvents: HistoricalEvent[] = [
       "gregorian": "ок. 717–718 гг."
     }
   },
-
   {
     "id": "umayyad-abu-hashim-abbasid-call",
     "title": "Абу Хашим призывает Мухаммада ибн Али выступить против Омейядов",
@@ -4217,7 +4216,6 @@ export const umayyadEvents: HistoricalEvent[] = [
       }
     ]
   },
-
   {
     "id": "umayyad-khaddash-killed",
     "title": "Разоблачение и гибель Хаддаша в Хорасане",
@@ -4537,7 +4535,6 @@ export const umayyadEvents: HistoricalEvent[] = [
       "gregorian": "ок. 745–746 гг."
     }
   },
-
   {
     "id": "umayyad-ibrahim-sends-abu-muslim",
     "title": "Ибрахим направляет Абу Муслима в Хорасан",
@@ -4581,9 +4578,7 @@ export const umayyadEvents: HistoricalEvent[] = [
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
       }
     ]
-  },
-
-
+  }
 ];
 
 export const boundaryScholarEvents: HistoricalEvent[] = [
