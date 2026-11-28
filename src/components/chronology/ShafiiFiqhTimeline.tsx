@@ -95,7 +95,7 @@ export function ShafiiFiqhTimeline() {
     </div> : <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline shafii-books-timeline">
       <ol className="epoch-timeline__list">
         {shafiiBooks.map(book => <li className="epoch-timeline__row" key={`${book.author}-${book.title}`}>
-          <div className="epoch-timeline__date">{book.creationDate ? <DateLabel date={{ hijri: book.creationDate, gregorian: "" }} label="Появление книги" /> : <span>Дата появления неизвестна</span>}</div>
+          <div className="epoch-timeline__date">{book.knownDate ? <DateLabel date={{ hijri: book.knownDate, gregorian: "" }} label="Известна с" /> : <span>Дата неизвестна</span>}</div>
           <div className="epoch-timeline__entry"><TimelineIcon book />
             <article className="shafii-book">
               <h3>{book.title}</h3>
