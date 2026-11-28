@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ShafiiFiqhTimeline } from "@/components/chronology/ShafiiFiqhTimeline";
+import { DateLabel } from "@/components/chronology/DateLabel";
 
 export const metadata: Metadata = {
   title: "Шафиитский фикх — Исламская хронология",
@@ -16,14 +17,23 @@ export const metadata: Metadata = {
 export default function ShafiiFiqhPage() {
   return <main className="chronology scholars-page shafii-page">
     <header className="site-header"><Link href="/" className="brand">Люди и эпохи</Link><Link href="/#collections">Все подборки</Link></header>
-    <nav className="breadcrumbs" aria-label="Хлебные крошки"><Link href="/">Главная</Link><span aria-hidden="true"> / </span><Link href="/#collections">Тематические подборки</Link><span aria-hidden="true"> / </span><span aria-current="page">Шафиитский фикх</span></nav>
-    <section className="scholar-intro">
+    <nav className="breadcrumbs" aria-label="Хлебные крошки">
+      <ol>
+        <li><Link href="/">Главная</Link></li>
+        <li aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m6 3 5 5-5 5" /></svg></li>
+        <li><Link href="/#collections">Тематические подборки</Link></li>
+        <li aria-hidden="true"><svg viewBox="0 0 16 16" fill="none"><path d="m6 3 5 5-5 5" /></svg></li>
+        <li aria-current="page">Шафиитский фикх</li>
+      </ol>
+    </nav>
+    <section className="epoch-intro shafii-intro">
       <p className="eyebrow">Тематическая подборка</p>
+      <DateLabel date={{ hijri: "150–1004 гг. х.", gregorian: "VIII–XVI вв." }} large />
       <h1>Хронология шафиитского фикха</h1>
       <p>Путь мазхаба через поколения: от имама аш-Шафии и его учеников к факихам, чьи труды стали опорой шафиитской правовой традиции.</p>
-      <p className="scholar-intro__note">Это обзорная подборка ключевых имён, а не полный перечень шафиитских учёных. Нажмите «Биография», чтобы открыть карточку личности.</p>
     </section>
     <ShafiiFiqhTimeline />
+    <p className="shafii-source">Список персоналий и упоминания книг взяты из справочника «Генеалогия оригинального текста “Аль-Мухаззаб”». Годы рождения добавлены по биографическим источникам там, где их удалось установить; приблизительные и спорные даты отмечены отдельно. PDF не приводит даты написания книг, поэтому они расположены по хронологии авторов.</p>
     <footer className="site-footer"><Link href="/#collections">← К тематическим подборкам</Link></footer>
   </main>;
 }
