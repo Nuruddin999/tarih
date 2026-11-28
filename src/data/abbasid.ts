@@ -157,10 +157,6 @@ export const abbasidPeriod: HistoricalPeriod = {
 };
 
 export const abbasidEvents: HistoricalEvent[] = [
-
-
-
-
   {
     id: "abbasid-caliphate",
     title: "Переход власти к Аббасидам",
