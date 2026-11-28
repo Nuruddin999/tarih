@@ -4217,6 +4217,28 @@ export const umayyadEvents: HistoricalEvent[] = [
     ]
   },
   {
+    "id": "umayyad-khaddash-killed",
+    "title": "Разоблачение и гибель Хаддаша в Хорасане",
+    "description": "Хаддаш (Аммар ибн Язид), назначенный проповедником аббасидского призыва в Хорасане, открыто проявил неверие и был разоблачён. В 118 г. х. его убил Асад ибн Абдаллах. Его действия подорвали доверие людей к аббасидскому призыву.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "118 г. х.",
+      "gregorian": "ок. 736–737 гг."
+    },
+    "sortOrder": 2545,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Последствия неосмотрительного выбора представителя движения",
+        "page": "240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=242"
+      }
+    ]
+  },
+  {
     "id": "umayyad-hisham-death",
     "title": "Смерть Хишама ибн Абд аль-Малика",
     "description": "Смерть Хишама завершила его длительное правление. Власть перешла к аль-Валиду ибн Язиду.",
@@ -4269,6 +4291,28 @@ export const umayyadEvents: HistoricalEvent[] = [
       }
     ],
     "dateNote": "Раби‘ аль-ахир 125 г. х. по книге."
+  },
+  {
+    "id": "umayyad-muhammad-ali-death-ibrahim-succession",
+    "title": "Смерть Мухаммада ибн Али и переход руководства призывом к Ибрахиму",
+    "description": "В 125 г. х. Мухаммад ибн Али умер, поручив сыну Ибрахиму продолжить руководство аббасидским призывом.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "125 г. х.",
+      "gregorian": "ок. 742–743 гг."
+    },
+    "sortOrder": 2555,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
   },
   {
     "id": "umayyad-walid-second",
@@ -4490,6 +4534,50 @@ export const umayyadEvents: HistoricalEvent[] = [
       "hijri": "128 г. х.",
       "gregorian": "ок. 745–746 гг."
     }
+  },
+  {
+    "id": "umayyad-ibrahim-sends-abu-muslim",
+    "title": "Ибрахим направляет Абу Муслима в Хорасан",
+    "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "128 г. х.",
+      "gregorian": "ок. 745–746 гг."
+    },
+    "sortOrder": 2600,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-abu-muslim-public-call-merv",
+    "title": "Абу Муслим открыто провозглашает призыв в Мерве",
+    "description": "В 129 г. х., получив письмо Ибрахима с указанием открыто провозгласить аббасидский призыв, Абу Муслим сделал это в Мерве. В день Ид аль-Фитр он провёл праздничную молитву.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "129 г. х.",
+      "gregorian": "ок. 746–747 гг."
+    },
+    "sortOrder": 2610,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
   }
 ];
 
