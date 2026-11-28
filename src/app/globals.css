@@ -1473,6 +1473,12 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 .scholar-timeline__date strong { font-size: 16px; font-weight: 500; }
 .scholar-timeline__date small { color: var(--muted); }
 .scholars-undated .person { margin-block: 16px; }
+.collection-card__art { display: grid; place-items: center; width: 112px; height: 112px; flex: 0 0 auto; }
+.collection-card__art img { width: 100%; height: 100%; object-fit: contain; }
+.shafii-count { color: var(--muted); font-size: 13px; margin: 24px 0; }
+.shafii-timeline .person { border-color: #d2ded8; }
+.shafii-timeline__sources { grid-column: 2; list-style: none; padding: 0 0 0 16px; margin: -16px 0 28px; font-size: 12px; }
+.shafii-timeline__sources a { color: #3f7b70; text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 900px) {
  .home-hero { gap: 20px; padding-block: 36px 40px; }
  .home-hero h1 { font-size: 42px; }
@@ -1495,6 +1501,7 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
  .epoch-card__art { width: 82%; height: 62%; }
  .home-page .epoch-card h3 { font-size: 12px; line-height: 1.35; }
  .collection-card__symbol { width: 64px; height: 64px; padding: 12px; border-radius: 16px; }
+ .collection-card__art { width: 78px; height: 78px; }
  .collection-card h3 { font-size: 14px; margin: 0; }
  .collection-card__status { top: 8px; right: 8px; font-size: 9px; padding: 3px 6px; }
  .home-collections { margin-top: 32px; }
@@ -1502,6 +1509,7 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
  .home-about h2 { margin-block: 12px; }
  .home-footer { flex-direction: column; gap: 8px; }
  .scholar-timeline > li { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-left: 18px; }
+ .shafii-timeline__sources { grid-column: 1; padding-left: 12px; margin-top: -12px; }
  .scholar-filters { gap: 14px; padding: 16px; }
 }
 @media (prefers-reduced-motion: reduce) { .home-page .epoch-card, .collection-card { transition: none; } }
