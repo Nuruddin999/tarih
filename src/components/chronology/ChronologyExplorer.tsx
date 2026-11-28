@@ -168,7 +168,7 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
       <p role="status">
         {isFiltering
           ? "Обновляем список…"
-          : `${category === "all" ? "Все личности" : categoryLabels[category]}$ · найдено: ${count}; событий: ${visibleEvents.length}`}
+          : `${category === "all" ? "Все личности" : categoryLabels[category]} · найдено: ${count}; событий: ${visibleEvents.length}`}
       </p>
     </div>
 

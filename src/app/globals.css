@@ -1991,30 +1991,3 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
   .collection-card--scholars .collection-card__symbol { inset: 8px 8px 68px; }
   .collection-card--scholars h3 { bottom: 14px; }
 }
-
-/* Center the scholar timeline rail on wide screens and balance dates and cards around it. */
-@media (min-width: 641px) {
-  .scholar-chronology .epoch-timeline__row {
-    grid-template-columns: minmax(0, 1fr) 50px minmax(0, 1fr);
-  }
-
-  .scholar-chronology .epoch-timeline__date {
-    display: flex;
-    grid-column: 1;
-    justify-content: flex-end;
-    padding-right: 20px;
-    text-align: right;
-  }
-
-  .scholar-chronology .epoch-timeline__date .historical-date {
-    align-items: flex-end;
-    margin-left: auto;
-    padding-right: 0;
-    text-align: right;
-  }
-
-  .scholar-chronology .epoch-timeline__entry {
-    grid-column: 2 / 4;
-    padding-left: 68px;
-  }
-}
