@@ -2,13 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import { categoryLabels } from "@/data/chronology";
-import type { HistoricalPeriod, PersonCategory } from "@/types/chronology";
+import type { EventFilterOption, HistoricalPeriod, PersonCategory } from "@/types/chronology";
 import { ComparisonPanel } from "./ComparisonPanel";
 
 type Category = PersonCategory | "all";
 type Props = {
   category: Category;
   categoryOptions: PersonCategory[];
+  eventFilters?: EventFilterOption[];
+  selectedEventFilter?: string;
+  getEventResultCount?: (filterId: string) => number;
   showEpochNavigation: boolean;
   showSearch: boolean;
   query: string;
@@ -16,20 +19,23 @@ type Props = {
   onQueryChange: (query: string) => void;
   getPeriods: (category: Category, query: string) => HistoricalPeriod[];
   getResultCount?: (category: Category, query: string) => number;
-  onApply: (category: Category, query: string, selected: string, periodId?: string) => void;
+  onApply: (category: Category, query: string, selected: string, periodId?: string, eventFilterId?: string) => void;
 };
 
-export function MobileFilters({ category, categoryOptions, showEpochNavigation, showSearch, query, selected, onQueryChange, getPeriods, getResultCount, onApply }: Props) {
+export function MobileFilters({ category, categoryOptions, eventFilters = [], selectedEventFilter = "all", getEventResultCount, showEpochNavigation, showSearch, query, selected, onQueryChange, getPeriods, getResultCount, onApply }: Props) {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [isOpen, setIsOpen] = useState(false);
   const [draft, setDraft] = useState<Category>(category);
   const [draftQuery, setDraftQuery] = useState(query);
   const [draftSelected, setDraftSelected] = useState(selected);
+  const [draftEventFilter, setDraftEventFilter] = useState(selectedEventFilter);
   const availablePeriods = getPeriods(draft, draftQuery);
-  const count = getResultCount
-    ? getResultCount(draft, draftQuery)
-    : new Set(availablePeriods.flatMap(period =>
-      period.groups.flatMap(group => group.people.map(entry => entry.personId)))).size;
+  const count = draftEventFilter !== "all" && getEventResultCount
+    ? getEventResultCount(draftEventFilter)
+    : getResultCount
+      ? getResultCount(draft, draftQuery)
+      : new Set(availablePeriods.flatMap(period =>
+        period.groups.flatMap(group => group.people.map(entry => entry.personId)))).size;
 
   useEffect(() => {
     if (!isOpen) return;
@@ -50,12 +56,13 @@ export function MobileFilters({ category, categoryOptions, showEpochNavigation, 
     setDraft(category);
     setDraftQuery(query);
     setDraftSelected(selected);
+    setDraftEventFilter(selectedEventFilter);
     dialogRef.current?.showModal();
     setIsOpen(true);
   }
 
   function apply(periodId?: string) {
-    onApply(draft, draftQuery, draftSelected, periodId);
+    onApply(draft, draftQuery, draftSelected, periodId, draftEventFilter);
     dialogRef.current?.close();
   }
 
@@ -66,7 +73,7 @@ export function MobileFilters({ category, categoryOptions, showEpochNavigation, 
         {showSearch && <input id="mobile-person-search" type="search" value={query}
           onChange={event => onQueryChange(event.target.value)} placeholder="Имя, город или событие" />}
         <button type="button" onClick={openFilters} aria-haspopup="dialog">
-          Фильтры{category !== "all" && <span className="mobile-filter-badge" aria-label="1 активный фильтр">1</span>}
+          Фильтры{(category !== "all" || selectedEventFilter !== "all") && <span className="mobile-filter-badge" aria-label="Активные фильтры">{Number(category !== "all") + Number(selectedEventFilter !== "all")}</span>}
         </button>
       </div>
     </div>
@@ -89,6 +96,13 @@ export function MobileFilters({ category, categoryOptions, showEpochNavigation, 
             </div>
           </section>
 
+          {eventFilters.length > 0 && <><h3 id="mobile-event-filters-title">События</h3>
+          <section className="mobile-filter-block" aria-labelledby="mobile-event-filters-title">
+            <div className="filter-buttons" role="group" aria-labelledby="mobile-event-filters-title">
+              <button type="button" aria-pressed={draftEventFilter === "all"} onClick={() => setDraftEventFilter("all")}>Все события</button>
+              {eventFilters.map(option => <button type="button" key={option.id} aria-pressed={draftEventFilter === option.id} onClick={() => setDraftEventFilter(option.id)}>{option.label}</button>)}
+            </div>
+          </section></>}
           {showSearch && <><h3 id="mobile-search-title">Поиск</h3>
           <section className="mobile-filter-block" aria-labelledby="mobile-search-title">
             <label className="explorer-label" htmlFor="modal-person-search">Имя, город или событие</label>
@@ -109,7 +123,7 @@ export function MobileFilters({ category, categoryOptions, showEpochNavigation, 
             selected={draftSelected} onSelect={setDraftSelected} />}
         </div>
         <footer className="mobile-filter-dialog__footer">
-          <button type="button" onClick={() => { setDraft("all"); setDraftQuery(""); setDraftSelected(""); }}>Сбросить</button>
+          <button type="button" onClick={() => { setDraft("all"); setDraftQuery(""); setDraftSelected(""); setDraftEventFilter("all"); }}>Сбросить</button>
           <button type="button" className="mobile-filter-apply" onClick={() => apply()}>
             Показать: {count}
           </button>
