@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { shafiiBooks, shafiiScholars } from "@/data/shafii-fiqh";
+import { shafiiBooks, shafiiPeriods, shafiiScholars } from "@/data/shafii-fiqh";
 import { DateLabel } from "./DateLabel";
 
 function TimelineIcon({ book = false }: { book?: boolean }) {
@@ -54,15 +54,29 @@ function ScholarBiography({ scholar }: { scholar: (typeof shafiiScholars)[number
 }
 
 export function ShafiiFiqhTimeline() {
-  const [view, setView] = useState<"people" | "books">("people");
+  const [view, setView] = useState<"events" | "people" | "books">("people");
   const panelId = "shafii-collection-content";
 
   return <div className="epoch-explorer shafii-chronology">
     <div className="period-views" role="group" aria-label="Содержимое подборки шафиитского фикха">
+      <button type="button" aria-pressed={view === "events"} aria-controls={panelId} onClick={() => setView("events")}>События <span>{shafiiPeriods.length}</span></button>
       <button type="button" aria-pressed={view === "people"} aria-controls={panelId} onClick={() => setView("people")}>Личности <span>{shafiiScholars.length}</span></button>
       <button type="button" aria-pressed={view === "books"} aria-controls={panelId} onClick={() => setView("books")}>Книги <span>{shafiiBooks.length}</span></button>
     </div>
-    {view === "people" ? <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline">
+    {view === "events" ? <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline shafii-periods-timeline">
+      <p className="epoch-timeline__note">В справочнике выделены четыре периода развития шафиитской школы.</p>
+      <ol className="epoch-timeline__list">
+        {shafiiPeriods.map(period => <li className="epoch-timeline__row" key={period.id}>
+          <div className="epoch-timeline__date"><DateLabel date={{ hijri: period.date, gregorian: "" }} label="Период" /></div>
+          <div className="epoch-timeline__entry"><TimelineIcon book />
+            <article className="shafii-period">
+              <h3>{period.title}</h3>
+              <p>{period.description}</p>
+            </article>
+          </div>
+        </li>)}
+      </ol>
+    </div> : view === "people" ? <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline">
       <ol className="epoch-timeline__list">
         {shafiiScholars.map(scholar => <li className="epoch-timeline__row" key={scholar.id}>
           <div className="epoch-timeline__date">

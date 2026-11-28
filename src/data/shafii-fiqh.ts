@@ -9,6 +9,21 @@ export type ShafiiScholarRecord = {
   detail: string;
 };
 
+export type ShafiiPeriodRecord = {
+  id: string;
+  title: string;
+  date: string;
+  description: string;
+};
+
+// Period names and descriptions follow the four sections in the attached PDF.
+export const shafiiPeriods: ShafiiPeriodRecord[] = [
+  { id: "founder", title: "Период основателя и ранних сподвижников", date: "III в. х.", description: "Эпоха зарождения мазхаба: имам аш-Шафи‘и и его непосредственные ученики в Ираке и Египте заложили основы школы и записали первые труды." },
+  { id: "ibn-surayj", title: "Эпоха Ибн Сурайджа и становления багдадской школы", date: "Конец III — начало IV в. х.", description: "Период систематизации фикха. Ибн Сурайдж и его ученики превратили мазхаб в структурированную правовую школу с чёткой методологией." },
+  { id: "schools", title: "Разделение на иракскую и хорасанскую школы", date: "IV — начало V в. х.", description: "Возникновение двух путей передачи шафиитского фикха: иракской школы под руководством Абу Хамида аль-Исфараини и хорасанской школы во главе с аль-Каффалем аль-Марвази." },
+  { id: "nizamiyya", title: "Золотой век Низамийи и великих богословов", date: "V в. х.", description: "Эпоха преподавания в Низамийе и создания трудов, ставших опорой мазхаба, включая «Аль-Мухаззаб» и «Аш-Шамиль»." },
+];
+
 export const shafiiScholars: ShafiiScholarRecord[] = [
   { id: "shafii", name: "Имам Мухаммад ибн Идрис аш-Шафи‘и", birthYear: "150", birthSource: "https://www.islamweb.net/ar/library/content/60/1668/الإمام-الشافعي", deathYear: 204, detail: "Основатель шафиитского мазхаба." },
   { id: "abu-ubayd-sallam", name: "Абу Убайд аль-Касим ибн Саллям", birthYear: "157", birthSource: "https://www.islamweb.net/ar/library/index.php?ID=1839&bk_no=60&flag=1&page=bookcontents", deathYear: 224, detail: "Ученик имама аш-Шафи‘и; выдающийся языковед и правовед." },
@@ -68,7 +83,13 @@ export const shafiiScholars: ShafiiScholarRecord[] = [
   { id: "khatib-baghdadi", name: "Аль-Хатиб аль-Багдади", deathYear: 463, detail: "Историк Багдада и мухаддис; ученик Абу ат-Таййиба ат-Табари." },
   { id: "ibn-sabbagh", name: "Ибн ас-Саббаг", deathYear: 477, detail: "Ученик Абу ат-Таййиба ат-Табари; автор «Аш-Шамиль» и первый преподаватель Низамийи." },
   { id: "juwayni", name: "Имам аль-Харамайн ‘Абд аль-Малик аль-Джувайни", birthYear: "417 или 419", birthSource: "https://islamweb.net/ar/library/index.php?ID=4528&bk_no=60&flag=1&page=bookcontents", birthNote: "Датировка расходится: в «Сияр а‘лям ан-нубаля» указано начало 419 г. х.; другие биографические источники приводят 417 г. х.", deathYear: 478, detail: "Выдающийся имам мазхаба и учитель аль-Газали." },
+  { id: "nawawi", name: "Имам ан-Навави — Яхья ибн Шараф", birthYear: "631", birthSource: "https://www.islamweb.net/ar/print.php?id=178497", deathYear: 676, detail: "Автор «Аль-Минхадж» и начатого им комментария «Аль-Маджму‘» к «Аль-Мухаззабу». Поздний комментатор исходного текста." },
+  { id: "subki-taqi", name: "Таки ад-Дин ас-Субки — Али ибн Абд аль-Кафи", birthYear: "683", birthSource: "https://islam.museum/ar/time-browser/s/person/taqi-al-din-al-subki/", deathYear: 756, detail: "Шафиитский кади и учёный; продолжил «Аль-Маджму‘» ан-Навави, но не завершил комментарий." },
+  { id: "subki-taj", name: "Тадж ад-Дин ас-Субки — Абд аль-Ваххаб ибн Али", birthYear: "727, 728 или 729", birthSource: "https://www.dar-alifta.org/ar/ourreligion/details/87/الإمام-تاج-الدين-السبكي", birthNote: "Источники расходятся между 727, 728 и 729 гг. х.", deathYear: 771, detail: "Шафиитский кади и автор «Табакат аш-шафи‘ийя аль-кубра». Сын Таки ад-Дина ас-Субки." },
+  { id: "zarkashi", name: "Бадр ад-Дин аз-Заркаши — Мухаммад ибн Бахадир", birthYear: "745", birthSource: "https://islamweb.net/ar/fatwa/80709/نبذة-عن-الإمام-الزركشي", deathYear: 794, detail: "Шафиитский правовед и усули; автор трудов по фикху, усулю и кораническим наукам." },
+  { id: "bulqini", name: "Сирадж ад-Дин аль-Булкини — Умар ибн Раслан", birthYear: "724", birthSource: "https://bukhari.islamweb.net/handle/1234/4364", deathYear: 805, detail: "Крупный шафиитский правовед, мухаддис и муфтий; автор «Тасхих аль-Минхадж»." },
   { id: "ibn-hajar-haytami", name: "Ибн Хаджар аль-Хайтами", birthYear: "909", birthSource: "https://bukhari.islamweb.net/handle/1234/2919", deathYear: 974, detail: "Поздний шафиитский правовед и муфтий; автор «Тухфат аль-мухтадж»." },
+  { id: "mutii", name: "Мухаммад Наджиб аль-Мути‘и", birthYear: "1334", birthSource: "https://almoajam.org/lists/inner/6938", birthNote: "В источниках год смерти приводится как 1406 или 1407 г. х.; здесь указан 1406 г. х. по каталогу его трудов.", deathYear: 1406, detail: "Современный шафиитский учёный и редактор; завершил работу над «Аль-Маджму‘» после ан-Навави и ас-Субки." },
 ];
 
 export type ShafiiBookRecord = {
@@ -90,5 +111,11 @@ export const shafiiBooks: ShafiiBookRecord[] = [
   { title: "Аль-Ибана", author: "furani", authorName: "Аль-Фурани", authorDeathYear: 461 },
   { title: "Аль-Мухаззаб", author: "shirazi", authorName: "Абу Исхак аш-Ширази", authorDeathYear: 476 },
   { title: "Аш-Шамиль", author: "ibn-sabbagh", authorName: "Ибн ас-Саббаг", authorDeathYear: 477 },
+  { title: "Аль-Маджму‘ шарх аль-Мухаззаб", author: "nawawi", authorName: "Имам ан-Навави", authorDeathYear: 676, source: "https://www.islamweb.com/ar/library/content/14/1/المجموع-شرح-المهذب" },
+  { title: "Такмилат аль-Маджму‘ (продолжение комментария ан-Навави)", author: "subki-taqi", authorName: "Таки ад-Дин ас-Субки", authorDeathYear: 756, source: "https://audio.islamweb.net/audio/lectures/fullcontent/356474" },
+  { title: "Табакат аш-шафи‘ийя аль-кубра", author: "subki-taj", authorName: "Тадж ад-Дин ас-Субки", authorDeathYear: 771, source: "https://www.dar-alifta.org/ar/ourreligion/details/87/الإمام-تاج-الدين-السبكي" },
+  { title: "Аль-Бахр аль-мухит фи усуль аль-фикх", author: "zarkashi", authorName: "Бадр ад-Дин аз-Заркаши", authorDeathYear: 794, source: "https://islamweb.net/ar/library/content/67/2/مقدمة-الزركشي" },
+  { title: "Тасхих аль-Минхадж", author: "bulqini", authorName: "Сирадж ад-Дин аль-Булкини", authorDeathYear: 805, source: "https://books.islam-db.com/author/%D8%A7%D9%84%D8%A8%D9%84%D9%82%D9%8A%D9%86%D9%8A_%D8%B3%D8%B1%D8%A7%D8%AC_%D8%A7%D9%84%D8%AF%D9%8A%D9%86" },
   { title: "Тухфат аль-мухтадж би-шарх аль-Минхадж", author: "ibn-hajar-haytami", authorName: "Ибн Хаджар аль-Хайтами", authorDeathYear: 974, source: "https://islamweb.net/ar/library/content/20/1/%D8%AA%D8%AD%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%81%D9%8A%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC?idfrom=1&idto=11790" },
+  { title: "Такмилат аль-Маджму‘ (завершение комментария)", author: "mutii", authorName: "Мухаммад Наджиб аль-Мути‘и", authorDeathYear: 1406, source: "https://app.turath.io/book/1026" },
 ].sort((a, b) => a.authorDeathYear - b.authorDeathYear);
