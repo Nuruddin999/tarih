@@ -98,26 +98,26 @@ export type ShafiiBookRecord = {
   title: string;
   author: string;
   authorName: string;
-  creationYear?: number;
-  creationDate?: string;
+  knownYear?: number;
+  knownDate?: string;
 };
 
 // Early works are transcribed from the attached guide; later additions carry their own source.
 export const shafiiBooks: ShafiiBookRecord[] = [
-  { title: "Мухтасар аль-Музани", author: "muzani", authorName: "Исма‘ил ибн Яхья аль-Музани", creationYear: 250, creationDate: "ок. 250 г. х." },
-  { title: "Ат-Талхис", author: "ibn-al-qass", authorName: "Абу аль-‘Аббас Ибн аль-Касс", creationYear: 320, creationDate: "ок. 320 г. х." },
-  { title: "Аль-Ифсах", author: "tabari-abu-ali", authorName: "Абу ‘Али ат-Табари", creationYear: 340, creationDate: "ок. 340 г. х." },
-  { title: "Шу‘аб аль-иман", author: "halimi", authorName: "Абу аль-Хасан аль-Халими", creationYear: 390, creationDate: "ок. 390 г. х." },
-  { title: "Аль-Хави аль-кабир", author: "mawardi", authorName: "Абу аль-Хасан аль-Маварди", creationYear: 430, creationDate: "ок. 430 г. х." },
-  { title: "Ас-Сунан аль-кубра", author: "bayhaqi", authorName: "Аль-Байхаки", creationYear: 430, creationDate: "ок. 430 г. х." },
-  { title: "Аль-Ибана", author: "furani", authorName: "Аль-Фурани", creationYear: 450, creationDate: "ок. 450 г. х." },
-  { title: "Аль-Мухаззаб", author: "shirazi", authorName: "Абу Исхак аш-Ширази", creationYear: 455, creationDate: "455–469 г. х." },
-  { title: "Аш-Шамиль", author: "ibn-sabbagh", authorName: "Ибн ас-Саббаг", creationYear: 460, creationDate: "ок. 460 г. х." },
-  { title: "Аль-Маджму‘ шарх аль-Мухаззаб", author: "nawawi", authorName: "Имам ан-Навави", creationYear: 662, creationDate: "С 662 г. х." },
-  { title: "Такмилат аль-Маджму‘ (продолжение комментария ан-Навави)", author: "subki-taqi", authorName: "Таки ад-Дин ас-Субки", creationYear: 733, creationDate: "733 г. х." },
-  { title: "Табакат аш-шафи‘ийя аль-кубра", author: "subki-taj", authorName: "Тадж ад-Дин ас-Субки", creationYear: 760, creationDate: "ок. 760 г. х." },
-  { title: "Аль-Бахр аль-мухит фи усуль аль-фикх", author: "zarkashi", authorName: "Бадр ад-Дин аз-Заркаши", creationYear: 780, creationDate: "ок. 780 г. х." },
-  { title: "Тасхих аль-Минхадж", author: "bulqini", authorName: "Сирадж ад-Дин аль-Булкини", creationYear: 790, creationDate: "ок. 790 г. х." },
-  { title: "Тухфат аль-мухтадж би-шарх аль-Минхадж", author: "ibn-hajar-haytami", authorName: "Ибн Хаджар аль-Хайтами", creationYear: 958, creationDate: "958 г. х." },
-  { title: "Такмилат аль-Маджму‘ (завершение комментария)", author: "mutii", authorName: "Мухаммад Наджиб аль-Мути‘и", creationYear: 1400, creationDate: "ок. 1400 г. х." },
-].sort((a, b) => (a.creationYear ?? Number.MAX_SAFE_INTEGER) - (b.creationYear ?? Number.MAX_SAFE_INTEGER) || a.title.localeCompare(b.title, "ru"));
+  { title: "Мухтасар аль-Музани", author: "muzani", authorName: "Исма‘ил ибн Яхья аль-Музани", knownYear: 250, knownDate: "ок. 250 г. х." },
+  { title: "Ат-Талхис", author: "ibn-al-qass", authorName: "Абу аль-‘Аббас Ибн аль-Касс", knownYear: 320, knownDate: "ок. 320 г. х." },
+  { title: "Аль-Ифсах", author: "tabari-abu-ali", authorName: "Абу ‘Али ат-Табари", knownYear: 340, knownDate: "ок. 340 г. х." },
+  { title: "Шу‘аб аль-иман", author: "halimi", authorName: "Абу аль-Хасан аль-Халими", knownYear: 390, knownDate: "ок. 390 г. х." },
+  { title: "Аль-Хави аль-кабир", author: "mawardi", authorName: "Абу аль-Хасан аль-Маварди", knownYear: 430, knownDate: "ок. 430 г. х." },
+  { title: "Ас-Сунан аль-кубра", author: "bayhaqi", authorName: "Аль-Байхаки", knownYear: 430, knownDate: "ок. 430 г. х." },
+  { title: "Аль-Ибана", author: "furani", authorName: "Аль-Фурани", knownYear: 450, knownDate: "ок. 450 г. х." },
+  { title: "Аль-Мухаззаб", author: "shirazi", authorName: "Абу Исхак аш-Ширази", knownYear: 455, knownDate: "455–469 г. х." },
+  { title: "Аш-Шамиль", author: "ibn-sabbagh", authorName: "Ибн ас-Саббаг", knownYear: 460, knownDate: "ок. 460 г. х." },
+  { title: "Аль-Маджму‘ шарх аль-Мухаззаб", author: "nawawi", authorName: "Имам ан-Навави", knownYear: 662, knownDate: "С 662 г. х." },
+  { title: "Такмилат аль-Маджму‘ (продолжение комментария ан-Навави)", author: "subki-taqi", authorName: "Таки ад-Дин ас-Субки", knownYear: 733, knownDate: "733 г. х." },
+  { title: "Табакат аш-шафи‘ийя аль-кубра", author: "subki-taj", authorName: "Тадж ад-Дин ас-Субки", knownYear: 760, knownDate: "ок. 760 г. х." },
+  { title: "Аль-Бахр аль-мухит фи усуль аль-фикх", author: "zarkashi", authorName: "Бадр ад-Дин аз-Заркаши", knownYear: 780, knownDate: "ок. 780 г. х." },
+  { title: "Тасхих аль-Минхадж", author: "bulqini", authorName: "Сирадж ад-Дин аль-Булкини", knownYear: 790, knownDate: "ок. 790 г. х." },
+  { title: "Тухфат аль-мухтадж би-шарх аль-Минхадж", author: "ibn-hajar-haytami", authorName: "Ибн Хаджар аль-Хайтами", knownYear: 958, knownDate: "958 г. х." },
+  { title: "Такмилат аль-Маджму‘ (завершение комментария)", author: "mutii", authorName: "Мухаммад Наджиб аль-Мути‘и", knownYear: 1400, knownDate: "ок. 1400 г. х." },
+].sort((a, b) => (a.knownYear ?? Number.MAX_SAFE_INTEGER) - (b.knownYear ?? Number.MAX_SAFE_INTEGER) || a.title.localeCompare(b.title, "ru"));
