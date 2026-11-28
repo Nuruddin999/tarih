@@ -2018,3 +2018,30 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
     padding-left: 68px;
   }
 }
+
+/* Center epoch timelines on desktop as well as the scholar collection. */
+@media (min-width: 641px) {
+  .epoch-explorer .epoch-timeline__row {
+    grid-template-columns: minmax(0, 1fr) 50px minmax(0, 1fr);
+  }
+
+  .epoch-explorer .epoch-timeline__date {
+    display: flex;
+    grid-column: 1;
+    justify-content: flex-end;
+    padding-right: 20px;
+    text-align: right;
+  }
+
+  .epoch-explorer .epoch-timeline__date .historical-date {
+    align-items: flex-end;
+    margin-left: auto;
+    padding-right: 0;
+    text-align: right;
+  }
+
+  .epoch-explorer .epoch-timeline__entry {
+    grid-column: 2 / 4;
+    padding-left: 68px;
+  }
+}
