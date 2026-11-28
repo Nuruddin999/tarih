@@ -20,6 +20,7 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
   }, [periodId]);
   const [category, setCategory] = useState<PersonCategory | "all">("all");
   const [eventFilter, setEventFilter] = useState("all");
+  useEffect(() => setEventFilter("all"), [periodId]);
   const [query, setQuery] = useState("");
   const [selected, setSelected] = useState("");
   const [isFiltering, setIsFiltering] = useState(false);
@@ -88,6 +89,7 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
       if (!periods.some(period => period.id === id)) return;
       if (filterTimer.current !== null) clearTimeout(filterTimer.current);
       setCategory("all");
+      setEventFilter("all");
       setQuery("");
       setIsFiltering(false);
       setPendingPeriod(id);
