@@ -57,6 +57,21 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
     ? new Set(periodsWithUniquePeople.find(period => period.id === periodId)?.groups.flatMap(group => group.people.map(entry => entry.personId)) ?? [])
     : null;
   const eventFilterOptions = periods.find(period => period.id === periodId)?.eventFilters ?? [];
+  useEffect(() => {
+    if (!periodId) return;
+    const filterId = new URLSearchParams(window.location.search).get("eventFilter");
+    if (filterId && eventFilterOptions.some(option => option.id === filterId)) {
+      setEventFilter(filterId);
+    }
+  }, [periodId, eventFilterOptions]);
+
+  function selectEventFilter(filterId: string) {
+    setEventFilter(filterId);
+    const url = new URL(window.location.href);
+    if (filterId === "all") url.searchParams.delete("eventFilter");
+    else url.searchParams.set("eventFilter", filterId);
+    window.history.replaceState(window.history.state, "", `${url.pathname}${url.search}${url.hash}`);
+  }
   const categoryOptions = periodPeopleIds
     ? [...new Set([...periodPeopleIds].flatMap(key => people[key]?.categories ?? []))].sort((a, b) => categoryLabels[a].localeCompare(categoryLabels[b], "ru"))
     : (Object.keys(categoryLabels) as PersonCategory[]);
@@ -139,7 +154,7 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
       getEventResultCount={filterId => filterEvents("", filterId).length}
       onApply={(filter, search, person, periodId, filterId) => {
         changeCategory(filter, false, false);
-        setEventFilter(filterId ?? "all");
+        selectEventFilter(filterId ?? "all");
         setQuery(search);
         setSelected(person);
         if (periodId) setPendingPeriod(periodId);
@@ -160,11 +175,11 @@ export function ChronologyExplorer({ periodId }: { periodId?: string }) {
       {eventFilterOptions.length > 0 && <>
         <h3 className="sidebar-block-title">События</h3>
         <div className="filter-buttons" role="group" aria-label="Темы событий">
-          <button type="button" aria-pressed={eventFilter === "all"} onClick={() => setEventFilter("all")}>Все события</button>
-          {eventFilterOptions.map(option => <button type="button" key={option.id} aria-pressed={eventFilter === option.id} onClick={() => setEventFilter(option.id)}>{option.label}</button>)}
+          <button type="button" aria-pressed={eventFilter === "all"} onClick={() => selectEventFilter("all")}>Все события</button>
+          {eventFilterOptions.map(option => <button type="button" key={option.id} aria-pressed={eventFilter === option.id} onClick={() => selectEventFilter(option.id)}>{option.label}</button>)}
         </div>
       </>}
-      <div className="filter-status"><span role="status">{isFiltering ? "Обновляем список…" : `Найдено личностей: ${count}`}</span><button type="button" onClick={() => { changeCategory("all", true); setEventFilter("all"); }}>Сбросить фильтры</button></div>
+      <div className="filter-status"><span role="status">{isFiltering ? "Обновляем список…" : `Найдено личностей: ${count}`}</span><button type="button" onClick={() => { changeCategory("all", true); selectEventFilter("all"); }}>Сбросить фильтры</button></div>
     </section>
     
     {!periodId && <><h3 id="sidebar-periods-title" className="sidebar-block-title desktop-only">Эпохи</h3>
