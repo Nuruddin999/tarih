@@ -72,12 +72,6 @@ export function ShafiiFiqhTimeline() {
             <article className="shafii-period">
               <h3>{period.title}</h3>
               <p>{period.description}</p>
-              {period.scholarIds?.length ? <ul className="shafii-period__scholars" aria-label="Учёные этого периода">
-                {period.scholarIds.map(id => {
-                  const scholar = shafiiScholars.find(item => item.id === id);
-                  return scholar ? <li key={scholar.id}>{scholar.name}<span>{scholar.deathYear} г. х.</span></li> : null;
-                })}
-              </ul> : null}
             </article>
           </div>
         </li>)}
