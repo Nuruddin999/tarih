@@ -3744,6 +3744,29 @@ export const umayyadEvents: HistoricalEvent[] = [
     "dateNote": "В «Аль-Маусу‘а аль-муяссара» разговор в аль-Хумайме отнесён к 99 г. х. «Тахзиб аль-камаль» указывает, что начало призыва к Мухаммаду ибн Али относится к 87 г. х.; здесь зафиксирован конкретный эпизод книги, а не бесспорное начало всего движения."
   },
   {
+    "id": "umayyad-abbasid-secret-network",
+    "title": "Создание тайной сети аббасидского призыва",
+    "description": "После эпизода в аль-Хумайме Мухаммад ибн Али начал организовывать тайное движение: его центрами стали Куфа и Хорасан, связанные с аль-Хумаймой сетью проповедников. Д‘аи передавали сведения под видом торговцев и паломников.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "После 99 г. х.",
+      "gregorian": "—"
+    },
+    "sortOrder": 2446,
+    "dateNote": "Книга описывает создание сети после эпизода 99 г. х., но не указывает точный год её организации.",
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "239–240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=241"
+      }
+    ]
+  },
+  {
     "id": "umayyad-umar-appointed",
     "title": "Назначение Умара ибн Абд аль-Азиза преемником Сулеймана",
     "description": "По совету Раджи ибн Хайвы Сулейман составил распоряжение о передаче власти Умару ибн Абд аль-Азизу. После смерти Сулеймана документ был оглашён и Умару принесли присягу.",
@@ -4072,6 +4095,28 @@ export const umayyadEvents: HistoricalEvent[] = [
     }
   },
   {
+    "id": "umayyad-abu-karima-killed",
+    "title": "Разгром ранней сети и гибель Абу Каримы ас-Сарраджа",
+    "description": "Когда аббасидский призыв начал распространяться в Хорасане, наместник Асад ибн Абдаллах аль-Касри схватил Абу Кариму ас-Сарраджа и его сторонников. В 107 г. х. их казнили.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "107 г. х.",
+      "gregorian": "ок. 725–726 гг."
+    },
+    "sortOrder": 2505,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=242"
+      }
+    ]
+  },
+  {
     "id": "umayyad-hasan-death",
     "title": "Смерть аль-Хасана аль-Басри",
     "description": "В Басре скончался аль-Хасан аль-Басри — учёный поколения табиинов, передатчик хадисов и известный наставник.",
@@ -4235,6 +4280,28 @@ export const umayyadEvents: HistoricalEvent[] = [
         "chapter": "Последствия неосмотрительного выбора представителя движения",
         "page": "240",
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=242"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-zayd-revolt-obstacle",
+    "title": "Восстание Зейда ибн Али осложняет деятельность аббасидского призыва",
+    "description": "Восстание Зейда ибн Али в Куфе стало новым препятствием для аббасидского призыва. Книга отмечает, что после этих событий движение смогло вернуться к прежней деятельности.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "122 г. х.",
+      "gregorian": "ок. 740–741 гг."
+    },
+    "sortOrder": 2548,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
       }
     ]
   },
@@ -4640,7 +4707,7 @@ export const umayyadEvents: HistoricalEvent[] = [
   {
     "id": "umayyad-abu-muslim-march-kufa",
     "title": "Победа над войсками Ирака и поход на Куфу",
-    "description": "В 132 г. х. силы Абу Муслима одержали победу над войсками из Ирака и направились к Куфе, где выступил в поддержку Аббасидов Мухаммад ибн Халид аль-Касри.",
+    "description": "После продвижения из Хорасана через земли Ирана войско Аббасидов под командованием Кахтабы ибн Шабиба перешло Евфрат и направилось к Куфе. В 132 г. х. там выступил в поддержку Аббасидов Мухаммад ибн Халид аль-Касри.",
     "periodId": "umayyad",
     "start": {
       "hijri": "132 г. х.",
@@ -4656,6 +4723,11 @@ export const umayyadEvents: HistoricalEvent[] = [
         "chapter": "Первое вооружённое столкновение между Омейядами и Аббасидами",
         "page": "242",
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=244"
+      }
+      },
+      {
+        "title": "Ибн аль-Асир · «Аль-Камиль» · Поход Кахтабы к Куфе и переход Евфрата",
+        "url": "https://www.islamweb.net/ar/library/content/126/974/"
       }
     ]
   },
@@ -4681,6 +4753,48 @@ export const umayyadEvents: HistoricalEvent[] = [
       }
     ]
   },
+  {
+    "id": "umayyad-battle-zab",
+    "title": "Битва при Забе: поражение Марвана II",
+    "description": "В Джумада II 132 г. х. войска Абдаллаха ибн Али, дяди ас-Саффаха, нанесли решающее поражение армии Марвана II у реки Заб. После этой битвы власть Омейядов в центре халифата рухнула.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "Джумада II 132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2660,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Ибн аль-Асир · «Аль-Камиль» · Сражение у реки Заб, 132 г. х.",
+        "url": "https://www.islamweb.net/ar/library/content/126/977/"
+      },
+      {
+        "title": "Ибн аль-Джаузи · «Аль-Мунтазам» · Битва при Забе и поражение Марвана",
+        "url": "https://www.islamweb.net/ar/library/content/421/1184/"
+      }
+    ]
+  },
+
+  {
+    "id": "umayyad-marwan-flight-death",
+    "title": "Бегство и гибель Марвана II",
+    "description": "После поражения при Забе Марван II бежал через Сирию в Египет. В 132 г. х. его настигли и убили в Бусире; с его гибелью Омейядский халифат пал.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2670,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Ибн аль-Джаузи · «Аль-Мунтазам» · Бегство и гибель Марвана II",
+        "url": "https://www.islamweb.net/ar/library/content/421/1185/"
+      }
+    ]
+  },
+
 ];
 
 export const boundaryScholarEvents: HistoricalEvent[] = [
