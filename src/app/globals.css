@@ -1488,6 +1488,9 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 .shafii-book .shafii-book__author { margin: 4px 0 8px; color: var(--ink); font-size: 13px; font-weight: 550; }
 .shafii-period h3 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.4; }
 .shafii-period p { margin: 8px 0 4px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+.shafii-period__scholars { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 8px 20px; margin: 14px 0 4px; padding: 0; list-style: none; }
+.shafii-period__scholars li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; border-bottom: 1px solid var(--border); padding: 7px 0; color: var(--ink); font-size: 13px; line-height: 1.5; }
+.shafii-period__scholars li span { color: var(--muted); white-space: nowrap; }
 .shafii-source { max-width: 920px; margin: 32px 0 12px; color: var(--muted); font-size: 12px; line-height: 1.6; }
 .shafii-scholar-source { margin: 16px 0 0; font-size: 13px; }
 .shafii-scholar-source a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
