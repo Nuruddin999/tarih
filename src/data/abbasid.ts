@@ -122,10 +122,10 @@ export const abbasidPeople: Record<string, Person> = {
 export const abbasidPeriod: HistoricalPeriod = {
   id: "early-schools",
   title: "Ранние Аббасиды",
-  description: "Раздел охватывает ранний период Аббасидского халифата (132–199 гг. х.) и включает правителей, события и учёных, умерших в этот период.",
+  description: "Раздел охватывает аббасидский призыв с 99 г. х. и ранний период Аббасидского халифата до 199 г. х.; включает ключевые события и правителей, а также учёных, умерших в этот период.",
   dates: {
-    hijri: "132–199 г. х.",
-    gregorian: "750–815 гг."
+    hijri: "99–199 г. х.",
+    gregorian: "ок. 717–815 гг."
   },
   groups: [
     {
@@ -157,6 +157,100 @@ export const abbasidPeriod: HistoricalPeriod = {
 };
 
 export const abbasidEvents: HistoricalEvent[] = [
+  {
+    "id": "umayyad-abu-hashim-abbasid-call",
+    "title": "Абу Хашим призывает Мухаммада ибн Али выступить против Омейядов",
+    "description": "В аль-Хумайме Абу Хашим, потомок Али, призвал Мухаммада ибн Али, главу рода Аббасидов, выступить против Омейядов.",
+    "periodId": "early-schools",
+    "start": {
+      "hijri": "99 г. х.",
+      "gregorian": "ок. 717–718 гг."
+    },
+    "sortOrder": 1,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "239",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=241"
+      },
+      {
+        "title": "Аль-Миззи · «Тахзиб аль-камаль» · биография Мухаммада ибн Али аль-Аббаси",
+        "author": "Джамал ад-Дин аль-Миззи",
+        "url": "https://www.islamweb.net/ar/library/content/1001/6670/index.php"
+      }
+    ],
+    "dateNote": "В «Аль-Маусу‘а аль-муяссара» разговор в аль-Хумайме отнесён к 99 г. х. «Тахзиб аль-камаль» указывает, что начало призыва к Мухаммаду ибн Али относится к 87 г. х.; здесь зафиксирован конкретный эпизод книги, а не бесспорное начало всего движения."
+  },
+  {
+    "id": "umayyad-muhammad-ali-death-ibrahim-succession",
+    "title": "Смерть Мухаммада ибн Али и переход руководства призывом к Ибрахиму",
+    "description": "В 125 г. х. Мухаммад ибн Али умер, поручив сыну Ибрахиму продолжить руководство аббасидским призывом.",
+    "periodId": "early-schools",
+    "start": {
+      "hijri": "125 г. х.",
+      "gregorian": "ок. 742–743 гг."
+    },
+    "sortOrder": 5,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-ibrahim-sends-abu-muslim",
+    "title": "Ибрахим направляет Абу Муслима в Хорасан",
+    "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
+    "periodId": "early-schools",
+    "start": {
+      "hijri": "128 г. х.",
+      "gregorian": "ок. 745–746 гг."
+    },
+    "sortOrder": 10,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-abu-muslim-public-call-merv",
+    "title": "Абу Муслим открыто провозглашает призыв в Мерве",
+    "description": "В 129 г. х., получив письмо Ибрахима с указанием открыто провозгласить аббасидский призыв, Абу Муслим сделал это в Мерве. В день Ид аль-Фитр он провёл праздничную молитву.",
+    "periodId": "early-schools",
+    "start": {
+      "hijri": "129 г. х.",
+      "gregorian": "ок. 746–747 гг."
+    },
+    "sortOrder": 15,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
   {
     id: "abbasid-caliphate",
     title: "Переход власти к Аббасидам",
