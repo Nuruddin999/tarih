@@ -68,6 +68,7 @@ export const shafiiScholars: ShafiiScholarRecord[] = [
   { id: "khatib-baghdadi", name: "Аль-Хатиб аль-Багдади", deathYear: 463, detail: "Историк Багдада и мухаддис; ученик Абу ат-Таййиба ат-Табари." },
   { id: "ibn-sabbagh", name: "Ибн ас-Саббаг", deathYear: 477, detail: "Ученик Абу ат-Таййиба ат-Табари; автор «Аш-Шамиль» и первый преподаватель Низамийи." },
   { id: "juwayni", name: "Имам аль-Харамайн ‘Абд аль-Малик аль-Джувайни", birthYear: "417 или 419", birthSource: "https://islamweb.net/ar/library/index.php?ID=4528&bk_no=60&flag=1&page=bookcontents", birthNote: "Датировка расходится: в «Сияр а‘лям ан-нубаля» указано начало 419 г. х.; другие биографические источники приводят 417 г. х.", deathYear: 478, detail: "Выдающийся имам мазхаба и учитель аль-Газали." },
+  { id: "ibn-hajar-haytami", name: "Ибн Хаджар аль-Хайтами", birthYear: "909", birthSource: "https://bukhari.islamweb.net/handle/1234/2919", deathYear: 974, detail: "Поздний шафиитский правовед и муфтий; автор «Тухфат аль-мухтадж»." },
 ];
 
 export type ShafiiBookRecord = {
@@ -75,9 +76,10 @@ export type ShafiiBookRecord = {
   author: string;
   authorName: string;
   authorDeathYear: number;
+  source?: string;
 };
 
-// Only titles explicitly named in the attached guide are listed here.
+// Early works are transcribed from the attached guide; later additions carry their own source.
 export const shafiiBooks: ShafiiBookRecord[] = [
   { title: "Мухтасар аль-Музани", author: "muzani", authorName: "Исма‘ил ибн Яхья аль-Музани", authorDeathYear: 264 },
   { title: "Ат-Талхис", author: "ibn-al-qass", authorName: "Абу аль-‘Аббас Ибн аль-Касс", authorDeathYear: 335 },
@@ -88,4 +90,5 @@ export const shafiiBooks: ShafiiBookRecord[] = [
   { title: "Аль-Ибана", author: "furani", authorName: "Аль-Фурани", authorDeathYear: 461 },
   { title: "Аль-Мухаззаб", author: "shirazi", authorName: "Абу Исхак аш-Ширази", authorDeathYear: 476 },
   { title: "Аш-Шамиль", author: "ibn-sabbagh", authorName: "Ибн ас-Саббаг", authorDeathYear: 477 },
+  { title: "Тухфат аль-мухтадж би-шарх аль-Минхадж", author: "ibn-hajar-haytami", authorName: "Ибн Хаджар аль-Хайтами", authorDeathYear: 974, source: "https://islamweb.net/ar/library/content/20/1/%D8%AA%D8%AD%D9%81%D8%A9%20%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D8%A7%D8%AC%20%D9%81%D9%8A%20%D8%B4%D8%B1%D8%AD%20%D8%A7%D9%84%D9%85%D9%86%D9%87%D8%A7%D8%AC?idfrom=1&idto=11790" },
 ].sort((a, b) => a.authorDeathYear - b.authorDeathYear);

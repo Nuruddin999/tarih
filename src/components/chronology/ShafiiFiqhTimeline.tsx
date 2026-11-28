@@ -80,6 +80,7 @@ export function ShafiiFiqhTimeline() {
             <article className="shafii-book">
               <h3>{book.title}</h3>
               <p className="shafii-book__author">{book.authorName}</p>
+              {book.source && <p className="shafii-scholar-source"><a href={book.source} target="_blank" rel="noreferrer">Источник: Islamweb</a></p>}
             </article>
           </div>
         </li>)}
