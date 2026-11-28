@@ -59,7 +59,7 @@ export function ShafiiFiqhTimeline() {
 
   return <div className="epoch-explorer shafii-chronology">
     <div className="period-views" role="group" aria-label="Содержимое подборки шафиитского фикха">
-      <button type="button" aria-pressed={view === "events"} aria-controls={panelId} onClick={() => setView("events")}>События <span>{shafiiPeriods.length}</span></button>
+      <button type="button" aria-pressed={view === "events"} aria-controls={panelId} onClick={() => setView("events")}>Этапы <span>{shafiiPeriods.length}</span></button>
       <button type="button" aria-pressed={view === "people"} aria-controls={panelId} onClick={() => setView("people")}>Личности <span>{shafiiScholars.length}</span></button>
       <button type="button" aria-pressed={view === "books"} aria-controls={panelId} onClick={() => setView("books")}>Книги <span>{shafiiBooks.length}</span></button>
     </div>
