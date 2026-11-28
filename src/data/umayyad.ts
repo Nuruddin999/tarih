@@ -4656,7 +4656,7 @@ export const umayyadEvents: HistoricalEvent[] = [
         "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
       }
     ]
-  }
+  },
   {
     "id": "umayyad-first-armed-clash-abbasid",
     "title": "Первое вооружённое столкновение аббасидского движения с Омейядами",
