@@ -105,7 +105,7 @@ export const abbasidPeople: Record<string, Person> = {
     description: "Сын Харуна ар-Рашида; получил власть после гибели аль-Амина.",
     dateNote: "Период его правления выходит за границы этого раздела.",
     sources: [bookSource(271)]
-  }
+  },
   "muhammadNafsZakiyya": {
     id: "muhammadNafsZakiyya",
     name: "Мухаммад ан-Нафс аз-Закийя ибн Абдуллах",
