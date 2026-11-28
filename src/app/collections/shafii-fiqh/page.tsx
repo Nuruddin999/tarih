@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ShafiiFiqhTimeline } from "@/components/chronology/ShafiiFiqhTimeline";
-import { DateLabel } from "@/components/chronology/DateLabel";
 
 export const metadata: Metadata = {
   title: "Шафиитский фикх — Исламская хронология",
@@ -27,8 +26,6 @@ export default function ShafiiFiqhPage() {
       </ol>
     </nav>
     <section className="epoch-intro shafii-intro">
-      <p className="eyebrow">Тематическая подборка</p>
-      <DateLabel date={{ hijri: "150–1406 гг. х.", gregorian: "VIII–XX вв." }} large />
       <h1>Хронология шафиитского фикха</h1>
       <p>Путь мазхаба через поколения: от имама аш-Шафии и его учеников к факихам, чьи труды стали опорой шафиитской правовой традиции.</p>
     </section>
