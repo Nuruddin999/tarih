@@ -64,7 +64,6 @@ export function ShafiiFiqhTimeline() {
       <button type="button" aria-pressed={view === "books"} aria-controls={panelId} onClick={() => setView("books")}>Книги <span>{shafiiBooks.length}</span></button>
     </div>
     {view === "events" ? <div id={panelId} className="epoch-timeline epoch-timeline--people shafii-timeline shafii-periods-timeline">
-      <p className="epoch-timeline__note">В справочнике выделены четыре периода развития шафиитской школы.</p>
       <ol className="epoch-timeline__list">
         {shafiiPeriods.map(period => <li className="epoch-timeline__row" key={period.id}>
           <div className="epoch-timeline__date"><DateLabel date={{ hijri: period.date, gregorian: "" }} label="Период" /></div>
