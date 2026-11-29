@@ -1450,9 +1450,9 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 .home-collections { margin-top: 44px; scroll-margin-top: 20px; }
 .collection-card { position: relative; }
 .collection-card--illustrated { display: block; padding: 0; overflow: hidden; }
-.collection-card--illustrated .collection-card__art { position: absolute; inset: 12px 14px 76px; width: auto; height: auto; margin: 0; }
+.collection-card--illustrated .collection-card__art { position: absolute; inset: 16px 16px 78px; width: auto; height: auto; margin: 0; }
 .collection-card--illustrated .collection-card__art img { display: block; width: 100%; height: 100%; object-fit: contain; }
-.collection-card--illustrated h3 { position: absolute; left: 8px; right: 8px; bottom: 18px; margin: 0; }
+.collection-card--illustrated h3 { position: absolute; left: 12px; right: 12px; bottom: 20px; margin: 0; }
 .collection-card__symbol { width: 100px; height: 100px; padding: 18px; border-radius: 22px; background: rgba(51,144,236,.1); color: #3390ec; }
 .collection-card__symbol svg { width: 100%; height: 100%; }
 .collection-card h3 { font-size: 18px; font-weight: 550; margin: 8px 0 0; text-align: center; }
