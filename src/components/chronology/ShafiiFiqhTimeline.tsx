@@ -47,16 +47,18 @@ function ScholarBiography({ scholar }: { scholar: (typeof shafiiScholars)[number
                 <strong className="shafii-biography-place__value">{scholar.livedIn.join(", ")}</strong>
               </div> : null}
             </div>
-            <div className="person__dates">
-              <div className="shafii-date-item">
-                {scholar.birthYear && <DateLabel label="Год рождения" date={{ hijri: `${scholar.birthYear} г. х.`, gregorian: "" }} />}
+            <div className="person__dates shafii-date-grid">
+              {scholar.birthYear
+                ? <DateLabel label="Год рождения" date={{ hijri: `${scholar.birthYear} г. х.`, gregorian: "" }} />
+                : <div className="shafii-date-placeholder" aria-hidden="true" />}
+              <DateLabel label="Год смерти" date={{ hijri: `${scholar.deathYear} г. х.`, gregorian: "" }} />
+              <div className="shafii-date-location">
                 {scholar.birthPlace && <div className="shafii-biography-place">
                   <span className="shafii-biography-place__label">Родился</span>
                   <strong className="shafii-biography-place__value">{scholar.birthPlace}</strong>
                 </div>}
               </div>
-              <div className="shafii-date-item">
-                <DateLabel label="Год смерти" date={{ hijri: `${scholar.deathYear} г. х.`, gregorian: "" }} />
+              <div className="shafii-date-location">
                 {scholar.deathPlace && <div className="shafii-biography-place">
                   <span className="shafii-biography-place__label">Умер</span>
                   <strong className="shafii-biography-place__value">{scholar.deathPlace}</strong>
