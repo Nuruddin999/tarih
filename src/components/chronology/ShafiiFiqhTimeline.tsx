@@ -41,7 +41,7 @@ function ScholarBiography({ scholar }: { scholar: (typeof shafiiScholars)[number
           <article className="person shafii-scholar-card">
             <div className="person__info">
               <h3 className="person__name">{scholar.name}</h3>
-              <p className="person__description">{scholar.detail}</p>
+              <p className="person__description">{scholar.biography}</p>
               {scholar.livedIn?.length ? <div className="shafii-biography-place shafii-biography-place--lived">
                 <span className="shafii-biography-place__label">Жил</span>
                 <strong className="shafii-biography-place__value">{scholar.livedIn.join(", ")}</strong>
