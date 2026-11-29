@@ -2029,7 +2029,15 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 
 /* Make birthplace, death place, and residence easy to scan in Shafii scholar cards. */
 .shafii-scholar-card .person__dates { align-items: start; }
-.shafii-date-item { min-width: 0; }
+.shafii-scholar-card .shafii-date-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  align-items: start;
+  row-gap: 12px;
+}
+.shafii-date-placeholder,
+.shafii-date-location { min-width: 0; }
+.shafii-date-placeholder { min-height: 1px; }
 .shafii-biography-place {
   display: flex;
   flex-direction: column;
@@ -2062,7 +2070,6 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 }
 .shafii-biography-place--lived .shafii-biography-place__value { overflow-wrap: anywhere; }
 @media (max-width: 640px) {
-  .shafii-scholar-card .person__dates { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shafii-biography-place__label { font-size: 12px; }
   .shafii-biography-place__value { font-size: 14px; }
 }
