@@ -29,9 +29,9 @@ export const shafiiPeriods: ShafiiPeriodRecord[] = [
 ];
 
 export const shafiiScholars: ShafiiScholarRecord[] = [
-  { id: "shafii", name: "Имам Мухаммад ибн Идрис аш-Шафи‘и", birthYear: "150", birthSource: "https://www.islamweb.net/ar/library/content/60/1668/الإمام-الشافعي", deathYear: 204, birthPlace: "Газа", livedIn: ["Мекка","Медина","Йемен","Багдад","Египет"], detail: "Основатель шафиитского мазхаба." },
+  { id: "shafii", name: "Имам Мухаммад ибн Идрис аш-Шафи‘и", birthYear: "150", birthSource: "https://www.islamweb.net/ar/library/content/60/1668/الإمام-الشافعي", deathYear: 204, birthPlace: "Газа", livedIn: ["Мекка","Медина","Багдад"], detail: "Основатель шафиитского мазхаба." },
   { id: "abu-ubayd-sallam", name: "Абу Убайд аль-Касим ибн Саллям", birthYear: "157", birthSource: "https://www.islamweb.net/ar/library/index.php?ID=1839&bk_no=60&flag=1&page=bookcontents", deathYear: 224, deathPlace: "Мекка", livedIn: ["Багдад","Тарсус","Мекка"], detail: "Ученик имама аш-Шафи‘и; выдающийся языковед и правовед." },
-  { id: "buwayti", name: "Юсуф ибн Яхья аль-Буайти", deathYear: 231, livedIn: ["Египет","Ирак"], detail: "Ближайший ученик имама аш-Шафи‘и; умер в темнице Багдада." },
+  { id: "buwayti", name: "Юсуф ибн Яхья аль-Буайти", deathYear: 231, detail: "Ближайший ученик имама аш-Шафи‘и; умер в темнице Багдада." },
   { id: "harmala", name: "Хармаля ибн Яхья аль-Мисри", birthYear: "166", birthSource: "https://islamweb.net/ar/library/content/60/2045/حرملة", deathYear: 243, detail: "Ученик аш-Шафи‘и и известный передатчик его трудов." },
   { id: "karabisi", name: "Абу ‘Али аль-Карабиси", deathYear: 245, detail: "Ученик аш-Шафи‘и багдадского периода." },
   { id: "rabi-jizi", name: "Ар-Раби‘ ибн Сулейман аль-Джизи", deathYear: 256, detail: "Ученик аш-Шафи‘и и передатчик его правовых положений." },
