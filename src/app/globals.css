@@ -2028,14 +2028,14 @@ body:has(.home-page) { background: #f4f4f5; color: #000; font-family: ui-rounded
 }
 
 /* Make birthplace, death place, and residence easy to scan in Shafii scholar cards. */
-.shafii-scholar-card .person__dates { align-items: start; }
-.shafii-date-item { min-width: 0; }
+.shafii-scholar-card .person__dates { align-items: stretch; }
+.shafii-date-item { display: flex; flex-direction: column; min-width: 0; }
 .shafii-biography-place {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 2px;
-  margin-top: 9px;
+  margin-top: auto;
   padding-top: 7px;
   border-top: 1px solid var(--border);
 }
