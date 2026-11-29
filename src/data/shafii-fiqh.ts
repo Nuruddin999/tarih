@@ -6,6 +6,9 @@ export type ShafiiScholarRecord = {
   birthYear?: string;
   birthSource?: string;
   birthNote?: string;
+  birthPlace?: string;
+  deathPlace?: string;
+  livedIn?: string[];
   detail: string;
 };
 
@@ -26,15 +29,15 @@ export const shafiiPeriods: ShafiiPeriodRecord[] = [
 ];
 
 export const shafiiScholars: ShafiiScholarRecord[] = [
-  { id: "shafii", name: "Имам Мухаммад ибн Идрис аш-Шафи‘и", birthYear: "150", birthSource: "https://www.islamweb.net/ar/library/content/60/1668/الإمام-الشافعي", deathYear: 204, detail: "Основатель шафиитского мазхаба." },
-  { id: "abu-ubayd-sallam", name: "Абу Убайд аль-Касим ибн Саллям", birthYear: "157", birthSource: "https://www.islamweb.net/ar/library/index.php?ID=1839&bk_no=60&flag=1&page=bookcontents", deathYear: 224, detail: "Ученик имама аш-Шафи‘и; выдающийся языковед и правовед." },
+  { id: "shafii", name: "Имам Мухаммад ибн Идрис аш-Шафи‘и", birthYear: "150", birthSource: "https://www.islamweb.net/ar/library/content/60/1668/الإمام-الشافعي", deathYear: 204, birthPlace: "Газа", livedIn: ["Мекка","Медина","Багдад"], detail: "Основатель шафиитского мазхаба." },
+  { id: "abu-ubayd-sallam", name: "Абу Убайд аль-Касим ибн Саллям", birthYear: "157", birthSource: "https://www.islamweb.net/ar/library/index.php?ID=1839&bk_no=60&flag=1&page=bookcontents", deathYear: 224, deathPlace: "Мекка", livedIn: ["Багдад","Тарсус","Мекка"], detail: "Ученик имама аш-Шафи‘и; выдающийся языковед и правовед." },
   { id: "buwayti", name: "Юсуф ибн Яхья аль-Буайти", deathYear: 231, detail: "Ближайший ученик имама аш-Шафи‘и; умер в темнице Багдада." },
   { id: "harmala", name: "Хармаля ибн Яхья аль-Мисри", birthYear: "166", birthSource: "https://islamweb.net/ar/library/content/60/2045/حرملة", deathYear: 243, detail: "Ученик аш-Шафи‘и и известный передатчик его трудов." },
   { id: "karabisi", name: "Абу ‘Али аль-Карабиси", deathYear: 245, detail: "Ученик аш-Шафи‘и багдадского периода." },
   { id: "rabi-jizi", name: "Ар-Раби‘ ибн Сулейман аль-Джизи", deathYear: 256, detail: "Ученик аш-Шафи‘и и передатчик его правовых положений." },
   { id: "yunus-abd-al-aala", name: "Юнус ибн ‘Абд аль-А‘ля", birthYear: "170", birthSource: "https://islamweb.net/ar/library/content/60/2273/يونس-بن-عبد-الأعلى", deathYear: 264, detail: "Ученик аш-Шафи‘и; египетский учёный и мухаддис." },
   { id: "muzani", name: "Исма‘ил ибн Яхья аль-Музани", birthYear: "175", birthSource: "https://www.islamweb.net/ar/library/content/60/2321/المزني", deathYear: 264, detail: "Ученик аш-Шафи‘и, автор «Мухтасар аль-Музани»." },
-  { id: "rabi-muradi", name: "Ар-Раби‘ ибн Сулейман аль-Муради", birthYear: "173 или 174", birthSource: "https://www.islamweb.net/ar/library/content/60/2366/", birthNote: "В «Сияр а‘лям ан-нубаля» указано: 174 г. х. или годом ранее.", deathYear: 270, detail: "Ученик аш-Шафи‘и и главный передатчик его египетских книг." },
+  { id: "rabi-muradi", name: "Ар-Раби‘ ибн Сулейман аль-Муради", birthYear: "173 или 174", birthSource: "https://www.islamweb.net/ar/library/content/60/2366/", birthNote: "В «Сияр а‘лям ан-нубаля» указано: 174 г. х. или годом ранее.", deathYear: 270, deathPlace: "Фустат", livedIn: ["Фустат"], detail: "Ученик аш-Шафи‘и и главный передатчик его египетских книг." },
   { id: "ibn-banna-shafii", name: "Ибн Банна аш-Шафи‘и", deathYear: 280, detail: "Ученик аш-Шафи‘и и аль-Музани; внук имама по женской линии." },
   { id: "abiwardi", name: "Абу Я‘куб аль-Абиварди", deathYear: 281, detail: "Ученик аль-Музани; хорасанский факих." },
   { id: "anmati", name: "Абу аль-Касим аль-Анмати", deathYear: 288, detail: "Ученик аль-Музани и ар-Раби‘ аль-Муради; распространял мазхаб в Ираке." },
@@ -68,7 +71,7 @@ export const shafiiScholars: ShafiiScholarRecord[] = [
   { id: "jurjani-khatn", name: "Аль-Джурджани аль-Хатн", deathYear: 398, detail: "Факих и кади Джурджана." },
   { id: "halimi", name: "Абу аль-Хасан аль-Халими", deathYear: 403, detail: "Ученик аль-Каффаля аш-Шаши; автор «Шу‘аб аль-иман»." },
   { id: "ibn-kij", name: "Абу аль-Касим Ибн Кидж", deathYear: 405, detail: "Ученик ад-Дараки; кади Динавара." },
-  { id: "isfarayini", name: "Абу Хамид аль-Исфараини", birthYear: "344", birthSource: "https://www.islamweb.net/ar/library/content/60/3929/أبو-حامد-الإسفراييني", deathYear: 406, detail: "Ученик ад-Дараки; глава багдадских шафиитов своего времени." },
+  { id: "isfarayini", name: "Абу Хамид аль-Исфараини", birthYear: "344", birthSource: "https://www.islamweb.net/ar/library/content/60/3929/أبو-حامد-الإسفراييني", deathYear: 406, deathPlace: "Багдад", livedIn: ["Багдад"], detail: "Ученик ад-Дараки; глава багдадских шафиитов своего времени." },
   { id: "ibn-furak", name: "Ибн Фурак", deathYear: 406, detail: "Шафиитский богослов и правовед." },
   { id: "hannati", name: "Аль-Хусайн ибн Мухаммад аль-Ханнати", deathYear: 415, detail: "Ученик аль-Каффаля аш-Шаши; знаток наследственного права." },
   { id: "qaffal-marwazi", name: "Аль-Каффаль аль-Марвази", birthYear: "ок. 327", birthSource: "https://islamweb.net/ar/library/content/60/4087/القفال", birthNote: "Приблизительно: аз-Захаби указывает, что учёный умер в 417 г. х. в возрасте 90 лет.", deathYear: 417, detail: "Ученик Абу Зайда аль-Марвази; глава хорасанской школы." },
@@ -77,14 +80,14 @@ export const shafiiScholars: ShafiiScholarRecord[] = [
   { id: "bab-shami", name: "Абу Хафс аль-Баб аш-Шами", deathYear: 435, detail: "Передатчик и факих." },
   { id: "qazwini-abu-hatim", name: "Абу Хатим аль-Казвини", deathYear: 440, detail: "Ученик ад-Дараки; автор трудов по основам фикха." },
   { id: "tabari-abu-tayyib", name: "Абу ат-Таййиб ат-Табари", deathYear: 450, detail: "Ученик ад-Дараки; кади Багдада и учитель автора «Аль-Мухаззаб»." },
-  { id: "mawardi", name: "Абу аль-Хасан аль-Маварди", birthYear: "364", birthSource: "https://www.islamweb.net/ar/consult/2112058/الإمام-الماوردي-حياته-وعلمه", deathYear: 450, detail: "Ученик аль-Исфараини и ас-Саймари; автор «Аль-Хави аль-кабир»." },
-  { id: "bayhaqi", name: "Аль-Байхаки", birthYear: "384", birthSource: "https://islamweb.net/ar/library/index.php?ID=4370&bk_no=60&flag=1&page=bookcontents", deathYear: 458, detail: "Ученик аль-Халими; мухаддис, автор «Ас-Сунан аль-кубра»." },
+  { id: "mawardi", name: "Абу аль-Хасан аль-Маварди", birthYear: "364", birthSource: "https://www.islamweb.net/ar/consult/2112058/الإمام-الماوردي-حياته-وعلمه", deathYear: 450, birthPlace: "Басра", deathPlace: "Багдад", livedIn: ["Басра","Багдад"], detail: "Ученик аль-Исфараини и ас-Саймари; автор «Аль-Хави аль-кабир»." },
+  { id: "bayhaqi", name: "Аль-Байхаки", birthYear: "384", birthSource: "https://islamweb.net/ar/library/index.php?ID=4370&bk_no=60&flag=1&page=bookcontents", deathYear: 458, birthPlace: "Хусровджерд", livedIn: ["Нишапур","Бейхак"], detail: "Ученик аль-Халими; мухаддис, автор «Ас-Сунан аль-кубра»." },
   { id: "furani", name: "Аль-Фурани", deathYear: 461, detail: "Хорасанский факих; ученик аль-Каффаля аль-Марвази, автор «Аль-Ибана»." },
-  { id: "qadi-husayn", name: "Кади Хусайн", deathYear: 462, detail: "Хорасанский учёный; ученик аль-Каффаля аль-Марвази." },
+  { id: "qadi-husayn", name: "Кади Хусайн", deathYear: 462, deathPlace: "Марв ар-Руд", livedIn: ["Марв ар-Руд"], detail: "Хорасанский учёный; ученик аль-Каффаля аль-Марвази." },
   { id: "khatib-baghdadi", name: "Аль-Хатиб аль-Багдади", deathYear: 463, detail: "Историк Багдада и мухаддис; ученик Абу ат-Таййиба ат-Табари." },
   { id: "ibn-sabbagh", name: "Ибн ас-Саббаг", deathYear: 477, detail: "Ученик Абу ат-Таййиба ат-Табари; автор «Аш-Шамиль» и первый преподаватель Низамийи." },
   { id: "juwayni", name: "Имам аль-Харамайн ‘Абд аль-Малик аль-Джувайни", birthYear: "417 или 419", birthSource: "https://islamweb.net/ar/library/index.php?ID=4528&bk_no=60&flag=1&page=bookcontents", birthNote: "Датировка расходится: в «Сияр а‘лям ан-нубаля» указано начало 419 г. х.; другие биографические источники приводят 417 г. х.", deathYear: 478, detail: "Выдающийся имам мазхаба и учитель аль-Газали." },
-  { id: "nawawi", name: "Имам ан-Навави — Яхья ибн Шараф", birthYear: "631", birthSource: "https://www.islamweb.net/ar/print.php?id=178497", deathYear: 676, detail: "Автор «Аль-Минхадж» и начатого им комментария «Аль-Маджму‘» к «Аль-Мухаззабу». Поздний комментатор исходного текста." },
+  { id: "nawawi", name: "Имам ан-Навави — Яхья ибн Шараф", birthYear: "631", birthSource: "https://www.islamweb.net/ar/print.php?id=178497", deathYear: 676, birthPlace: "Нава", deathPlace: "Нава", livedIn: ["Дамаск"], detail: "Автор «Аль-Минхадж» и начатого им комментария «Аль-Маджму‘» к «Аль-Мухаззабу». Поздний комментатор исходного текста." },
   { id: "subki-taqi", name: "Таки ад-Дин ас-Субки — Али ибн Абд аль-Кафи", birthYear: "683", birthSource: "https://islam.museum/ar/time-browser/s/person/taqi-al-din-al-subki/", deathYear: 756, detail: "Шафиитский кади и учёный; продолжил «Аль-Маджму‘» ан-Навави, но не завершил комментарий." },
   { id: "subki-taj", name: "Тадж ад-Дин ас-Субки — Абд аль-Ваххаб ибн Али", birthYear: "727, 728 или 729", birthSource: "https://www.dar-alifta.org/ar/ourreligion/details/87/الإمام-تاج-الدين-السبكي", birthNote: "Источники расходятся между 727, 728 и 729 гг. х.", deathYear: 771, detail: "Шафиитский кади и автор «Табакат аш-шафи‘ийя аль-кубра». Сын Таки ад-Дина ас-Субки." },
   { id: "zarkashi", name: "Бадр ад-Дин аз-Заркаши — Мухаммад ибн Бахадир", birthYear: "745", birthSource: "https://islamweb.net/ar/fatwa/80709/نبذة-عن-الإمام-الزركشي", deathYear: 794, detail: "Шафиитский правовед и усули; автор трудов по фикху, усулю и кораническим наукам." },
