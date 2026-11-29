@@ -44,8 +44,9 @@ function ScholarBiography({ scholar }: { scholar: (typeof shafiiScholars)[number
               {scholar.birthYear && <DateLabel label="Год рождения" date={{ hijri: `${scholar.birthYear} г. х.`, gregorian: "" }} />}
               <DateLabel label="Год смерти" date={{ hijri: `${scholar.deathYear} г. х.`, gregorian: "" }} />
             </div>
-            {scholar.birthNote && <p className="person__date-note">{scholar.birthNote}</p>}
-            {scholar.birthSource && <p className="shafii-scholar-source"><a href={scholar.birthSource} target="_blank" rel="noreferrer">Источник даты рождения</a></p>}
+            {scholar.birthPlace && <p className="person__date-note">Родился: {scholar.birthPlace}</p>}
+            {scholar.deathPlace && <p className="person__date-note">Умер: {scholar.deathPlace}</p>}
+            {scholar.livedIn?.length ? <p className="person__date-note">Жил: {scholar.livedIn.join(", ")}</p> : null}
           </article>
         </div>
       </div>
