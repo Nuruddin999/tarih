@@ -107,6 +107,14 @@ export type ShafiiBookRecord = {
 
 // Early works are transcribed from the attached guide; later additions carry their own source.
 export const shafiiBooks: ShafiiBookRecord[] = [
+  { title: "Ар-Рисаля", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "не позднее 204 г. х." },
+  { title: "Аль-Умм", author: "shafii", authorName: "Имам аш-Шафи‘и; передача ар-Раби‘ аль-Муради", knownYear: 231, knownDate: "Передавалось не позднее 231 г. х." },
+  { title: "Ихтиляф аль-хадис", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "не позднее 204 г. х." },
+  { title: "Джима‘ аль-‘ильм", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "не позднее 204 г. х." },
+  { title: "Ибталь аль-истихсан", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "не позднее 204 г. х." },
+  { title: "Ахкам аль-Куран", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "Упоминается среди его трудов; точная дата неизвестна" },
+  { title: "Китаб аль-Кияс", author: "shafii", authorName: "Имам Мухаммад ибн Идрис аш-Шафи‘и", knownYear: 204, knownDate: "не позднее 204 г. х." },
+  { title: "Муснад аш-Шафи‘и", author: "shafii", authorName: "Поздний сборник передач от аш-Шафи‘и", knownYear: 360, knownDate: "Составлен не позднее 360 г. х." },
   { title: "Мухтасар аль-Музани", author: "muzani", authorName: "Исма‘ил ибн Яхья аль-Музани", knownYear: 250, knownDate: "ок. 250 г. х." },
   { title: "Ат-Талхис", author: "ibn-al-qass", authorName: "Абу аль-‘Аббас Ибн аль-Касс", knownYear: 320, knownDate: "ок. 320 г. х." },
   { title: "Аль-Ифсах", author: "tabari-abu-ali", authorName: "Абу ‘Али ат-Табари", knownYear: 340, knownDate: "ок. 340 г. х." },
