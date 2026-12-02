@@ -45,6 +45,12 @@ export type HistoricalPeriod = {
   description: string;
   dates: HistoricalDate;
   groups: PeriodGroup[];
+  eventFilters?: EventFilterOption[];
+};
+
+export type EventFilterOption = {
+  id: string;
+  label: string;
 };
 
 /** Ссылка на книгу, главу или видеоурок; URL необязателен для печатных изданий. */
@@ -72,6 +78,7 @@ export type HistoricalEvent = {
   title: string;
   description?: string;
   periodId: HistoricalPeriod["id"];
+  eventFilterIds?: string[];
   /** Начало события или его единственная дата. */
   start?: HistoricalDate;
   end?: HistoricalDate;
