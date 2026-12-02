@@ -1149,6 +1149,9 @@ export const umayyadPeriod: HistoricalPeriod = {
     "hijri": "41–132 г. х.",
     "gregorian": "661–750 гг."
   },
+  "eventFilters": [
+    { "id": "abbasid-revolt", "label": "Восстание Аббасидов" }
+  ],
   "groups": [
     {
       "id": "umayyad-people",
@@ -3734,6 +3737,59 @@ export const umayyadEvents: HistoricalEvent[] = [
     }
   },
   {
+    "id": "umayyad-abu-hashim-abbasid-call",
+    "title": "Абу Хашим призывает Мухаммада ибн Али выступить против Омейядов",
+    "description": "В аль-Хумайме Абу Хашим, потомок Али, призвал Мухаммада ибн Али, главу рода Аббасидов, выступить против Омейядов.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "99 г. х.",
+      "gregorian": "ок. 717–718 гг."
+    },
+    "sortOrder": 2445,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "239",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=241"
+      },
+      {
+        "title": "Аль-Миззи · «Тахзиб аль-камаль» · биография Мухаммада ибн Али аль-Аббаси",
+        "author": "Джамал ад-Дин аль-Миззи",
+        "url": "https://www.islamweb.net/ar/library/content/1001/6670/index.php"
+      }
+    ],
+    "dateNote": "В «Аль-Маусу‘а аль-муяссара» разговор в аль-Хумайме отнесён к 99 г. х. «Тахзиб аль-камаль» указывает, что начало призыва к Мухаммаду ибн Али относится к 87 г. х.; здесь зафиксирован конкретный эпизод книги, а не бесспорное начало всего движения."
+  },
+  {
+    "id": "umayyad-abbasid-secret-network",
+    "title": "Создание тайной сети аббасидского призыва",
+    "description": "После эпизода в аль-Хумайме Мухаммад ибн Али начал организовывать тайное движение: его центрами стали Куфа и Хорасан, связанные с аль-Хумаймой сетью проповедников. Д‘аи передавали сведения под видом торговцев и паломников.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "После 99 г. х.",
+      "gregorian": "—"
+    },
+    "sortOrder": 2446,
+    "dateNote": "Книга описывает создание сети после эпизода 99 г. х., но не указывает точный год её организации.",
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "239–240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=241"
+      }
+    ]
+  },
+  {
     "id": "umayyad-umar-appointed",
     "title": "Назначение Умара ибн Абд аль-Азиза преемником Сулеймана",
     "description": "По совету Раджи ибн Хайвы Сулейман составил распоряжение о передаче власти Умару ибн Абд аль-Азизу. После смерти Сулеймана документ был оглашён и Умару принесли присягу.",
@@ -4062,6 +4118,29 @@ export const umayyadEvents: HistoricalEvent[] = [
     }
   },
   {
+    "id": "umayyad-abu-karima-killed",
+    "title": "Разгром ранней сети и гибель Абу Каримы ас-Сарраджа",
+    "description": "Когда аббасидский призыв начал распространяться в Хорасане, наместник Асад ибн Абдаллах аль-Касри схватил Абу Кариму ас-Сарраджа и его сторонников. В 107 г. х. их убили.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "107 г. х.",
+      "gregorian": "ок. 725–726 гг."
+    },
+    "sortOrder": 2505,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Как началось аббасидское движение",
+        "page": "240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=242"
+      }
+    ]
+  },
+  {
     "id": "umayyad-hasan-death",
     "title": "Смерть аль-Хасана аль-Басри",
     "description": "В Басре скончался аль-Хасан аль-Басри — учёный поколения табиинов, передатчик хадисов и известный наставник.",
@@ -4207,6 +4286,52 @@ export const umayyadEvents: HistoricalEvent[] = [
     ]
   },
   {
+    "id": "umayyad-khaddash-killed",
+    "title": "Разоблачение и гибель Хаддаша в Хорасане",
+    "description": "Хаддаш (Аммар ибн Язид), назначенный проповедником аббасидского призыва в Хорасане, открыто проявил неверие и был разоблачён. В 118 г. х. его убил Асад ибн Абдаллах. Его действия подорвали доверие людей к аббасидскому призыву.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "118 г. х.",
+      "gregorian": "ок. 736–737 гг."
+    },
+    "sortOrder": 2545,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Последствия неосмотрительного выбора представителя движения",
+        "page": "240",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=242"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-zayd-revolt-obstacle",
+    "title": "Восстание Зейда ибн Али осложняет деятельность аббасидского призыва",
+    "description": "Восстание Зейда ибн Али в Куфе стало новым препятствием для аббасидского призыва. Книга отмечает, что после этих событий движение смогло вернуться к прежней деятельности.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "122 г. х.",
+      "gregorian": "ок. 740–741 гг."
+    },
+    "sortOrder": 2548,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
+  {
     "id": "umayyad-hisham-death",
     "title": "Смерть Хишама ибн Абд аль-Малика",
     "description": "Смерть Хишама завершила его длительное правление. Власть перешла к аль-Валиду ибн Язиду.",
@@ -4259,6 +4384,29 @@ export const umayyadEvents: HistoricalEvent[] = [
       }
     ],
     "dateNote": "Раби‘ аль-ахир 125 г. х. по книге."
+  },
+  {
+    "id": "umayyad-muhammad-ali-death-ibrahim-succession",
+    "title": "Смерть Мухаммада ибн Али и переход руководства призывом к Ибрахиму",
+    "description": "В 125 г. х. Мухаммад ибн Али умер, поручив сыну Ибрахиму продолжить руководство аббасидским призывом.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "125 г. х.",
+      "gregorian": "ок. 742–743 гг."
+    },
+    "sortOrder": 2555,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
   },
   {
     "id": "umayyad-walid-second",
@@ -4400,87 +4548,204 @@ export const umayyadEvents: HistoricalEvent[] = [
     }
   },
   {
-    "id": "umayyad-dahhak",
-    "title": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
-    "description": "Ад-Даххак возглавил хариджитов, занял Куфу и распространил власть на другие области. Марван ибн Мухаммад выступил против него; ад-Даххак погиб в сражении.",
+    "id": "umayyad-ibrahim-sends-abu-muslim",
+    "title": "Ибрахим направляет Абу Муслима в Хорасан",
+    "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
     "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
     "start": {
-      "hijri": "127 г. х.",
-      "gregorian": "ок. 744–745 гг."
+      "hijri": "128 г. х.",
+      "gregorian": "ок. 745–746 гг."
     },
-    "sortOrder": 2590,
-    "participants": [
-      {
-        "personId": "dahhakShaybani",
-        "role": "Предводитель хариджитов в последние годы Омейядского халифата.",
-        "sortOrder": 0,
-        "sources": [
-          {
-            "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
-            "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
-            "volume": "1",
-            "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
-            "page": "186",
-            "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
-          },
-          {
-            "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
-            "url": "https://islamweb.net/ar/library/content/200/18699/"
-          },
-          {
-            "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
-            "url": "https://islamweb.net/ar/library/content/200/18706/"
-          }
-        ]
-      },
-      {
-        "personId": "marwanMuhammad",
-        "role": "Последний омейядский халиф в Дамаске.",
-        "sortOrder": 10,
-        "sources": [
-          {
-            "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
-            "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
-            "volume": "1",
-            "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
-            "page": "186",
-            "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
-          },
-          {
-            "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
-            "url": "https://islamweb.net/ar/library/content/200/18699/"
-          },
-          {
-            "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
-            "url": "https://islamweb.net/ar/library/content/200/18706/"
-          }
-        ]
-      }
-    ],
+    "sortOrder": 2600,
+    "participants": [],
     "sources": [
       {
         "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
         "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
         "volume": "1",
-        "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
-        "page": "186",
-        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
-      },
-      {
-        "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
-        "url": "https://islamweb.net/ar/library/content/200/18699/"
-      },
-      {
-        "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
-        "url": "https://islamweb.net/ar/library/content/200/18706/"
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
       }
-    ],
-    "dateNote": "Это отдельный деятель, не Шабиб ибн Язид. Даты уточнены по годовым разделам Islamweb: выступление в 127, гибель в 128 г. х.; указана также версия 129 г. х.",
-    "end": {
-      "hijri": "128 г. х.",
-      "gregorian": "ок. 745–746 гг."
-    }
-  }
+    ]
+  },
+  {
+    "id": "umayyad-abu-muslim-public-call-merv",
+    "title": "Абу Муслим открыто провозглашает призыв в Мерве",
+    "description": "В 129 г. х., получив письмо Ибрахима с указанием открыто провозгласить аббасидский призыв, Абу Муслим сделал это в Мерве. В день Ид аль-Фитр он провёл праздничную молитву.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "129 г. х.",
+      "gregorian": "ок. 746–747 гг."
+    },
+    "sortOrder": 2610,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Аббасидское движение в Мерве",
+        "page": "241",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=243"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-first-armed-clash-abbasid",
+    "title": "Первое вооружённое столкновение аббасидского движения с Омейядами",
+    "description": "Отряд Абу Муслима под командованием Малика ибн аль-Хайсама разбил силы, посланные Насром ибн Сайяром. Это стало первым вооружённым столкновением аббасидского движения с Омейядами.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "ок. 130 г. х.",
+      "gregorian": "ок. 747–748 гг."
+    },
+    "sortOrder": 2620,
+    "dateNote": "Основная книга не указывает точный год столкновения. Около 130 г. х. — приблизительная датировка по последовательности рассказа: после открытого провозглашения призыва в 129 г. х. и до событий 131 г. х.",
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Первое вооружённое столкновение между Омейядами и Аббасидами",
+        "page": "242",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=244"
+      },
+      {
+        "title": "Ибн аль-Асир · «Аль-Камиль» · Первое сражение между сторонниками Абу Муслима и Насра",
+        "url": "https://www.islamweb.net/ar/library/content/126/946/"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-nasr-flees-khurasan",
+    "title": "Бегство Насра ибн Сайяра и переход Хорасана к Абу Муслиму",
+    "description": "К 131 г. х. Абу Муслим укрепился в Хорасане, а Наср ибн Сайяр бежал. Вскоре Наср умер, и Хорасан перешёл под контроль Абу Муслима.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "131 г. х.",
+      "gregorian": "ок. 748–749 гг."
+    },
+    "sortOrder": 2630,
+    "dateNote": "В основной книге бегство и смерть Насра отнесены к 131 г. х. В «Аль-Бидая ва-н-нихая» его уход из Марва помещён под 130 г. х., а смерть — под 131 г. х.",
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Первое вооружённое столкновение между Омейядами и Аббасидами",
+        "page": "242",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=244"
+      },
+      {
+        "title": "Ибн Касир · «Аль-Бидая ва-н-нихая» · Бегство Насра из Марва (130 г. х.)",
+        "url": "https://www.islamweb.net/ar/library/content/59/1109/"
+      },
+      {
+        "title": "Ибн Касир · «Аль-Бидая ва-н-нихая» · Смерть Насра (131 г. х.)",
+        "url": "https://islamweb.net/ar/library/content/59/1112/"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-abu-muslim-march-kufa",
+    "title": "Победа над войсками Ирака и поход на Куфу",
+    "description": "В 132 г. х. войско Аббасидов под командованием Кахтабы ибн Шабиба после продвижения из Хорасана через земли Ирана перешло Евфрат, разбило силы Ибн Хубайры и направилось к Куфе. В Куфе Мухаммад ибн Халид аль-Касри выступил в поддержку Аббасидов.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2640,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Первое вооружённое столкновение между Омейядами и Аббасидами",
+        "page": "242",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=244"
+      },
+      {
+        "title": "Ибн аль-Асир · «Аль-Камиль» · Поход Кахтабы к Куфе и переход Евфрата",
+        "url": "https://www.islamweb.net/ar/library/content/126/974/"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-ibrahim-death-abdullah-succession",
+    "title": "Гибель Ибрахима ибн Мухаммада и назначение Абдаллаха преемником",
+    "description": "В 132 г. х. Ибрахим ибн Мухаммад умер в заключении у Марвана ибн Мухаммада. Перед смертью он назначил руководителем движения своего брата Абдаллаха, будущего халифа ас-Саффаха.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2650,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Первое вооружённое столкновение между Омейядами и Аббасидами",
+        "page": "242",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=244"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-battle-zab",
+    "title": "Битва при Забе: поражение Марвана II",
+    "description": "В Джумада II 132 г. х. войска Абдаллаха ибн Али, дяди ас-Саффаха, нанесли решающее поражение армии Марвана II у реки Заб. После этой битвы власть Омейядов в центре халифата рухнула.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "Джумада II 132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2660,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Ибн аль-Асир · «Аль-Камиль» · Сражение у реки Заб, 132 г. х.",
+        "url": "https://www.islamweb.net/ar/library/content/126/977/"
+      },
+      {
+        "title": "Ибн аль-Джаузи · «Аль-Мунтазам» · Битва при Забе и поражение Марвана",
+        "url": "https://www.islamweb.net/ar/library/content/421/1184/"
+      }
+    ]
+  },
+  {
+    "id": "umayyad-marwan-flight-death",
+    "title": "Бегство и гибель Марвана II",
+    "description": "После поражения при Забе Марван II бежал через Сирию в Египет. В 132 г. х. его настигли и убили в Бусире; с его гибелью Омейядский халифат пал.",
+    "periodId": "umayyad",
+    "eventFilterIds": ["abbasid-revolt"],
+    "start": {
+      "hijri": "132 г. х.",
+      "gregorian": "ок. 749–750 гг."
+    },
+    "sortOrder": 2670,
+    "participants": [],
+    "sources": [
+      {
+        "title": "Ибн аль-Джаузи · «Аль-Мунтазам» · Бегство и гибель Марвана II",
+        "url": "https://www.islamweb.net/ar/library/content/421/1185/"
+      }
+    ]
+  },
+
 ];
 
 export const boundaryScholarEvents: HistoricalEvent[] = [
