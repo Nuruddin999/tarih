@@ -4548,6 +4548,88 @@ export const umayyadEvents: HistoricalEvent[] = [
     }
   },
   {
+    "id": "umayyad-dahhak",
+    "title": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
+    "description": "Ад-Даххак возглавил хариджитов, занял Куфу и распространил власть на другие области. Марван ибн Мухаммад выступил против него; ад-Даххак погиб в сражении.",
+    "periodId": "umayyad",
+    "start": {
+      "hijri": "127 г. х.",
+      "gregorian": "ок. 744–745 гг."
+    },
+    "sortOrder": 2590,
+    "participants": [
+      {
+        "personId": "dahhakShaybani",
+        "role": "Предводитель хариджитов в последние годы Омейядского халифата.",
+        "sortOrder": 0,
+        "sources": [
+          {
+            "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+            "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+            "volume": "1",
+            "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
+            "page": "186",
+            "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
+          },
+          {
+            "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
+            "url": "https://islamweb.net/ar/library/content/200/18699/"
+          },
+          {
+            "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
+            "url": "https://islamweb.net/ar/library/content/200/18706/"
+          }
+        ]
+      },
+      {
+        "personId": "marwanMuhammad",
+        "role": "Последний омейядский халиф в Дамаске.",
+        "sortOrder": 10,
+        "sources": [
+          {
+            "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+            "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+            "volume": "1",
+            "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
+            "page": "186",
+            "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
+          },
+          {
+            "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
+            "url": "https://islamweb.net/ar/library/content/200/18699/"
+          },
+          {
+            "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
+            "url": "https://islamweb.net/ar/library/content/200/18706/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Аль-Маусу‘а аль-муяссара фи-т-тарих аль-ислями",
+        "author": "Коллектив исследований и исламских наук; предисловие Рагиба ас-Сирджани",
+        "volume": "1",
+        "chapter": "Восстание ад-Даххака ибн Кайса аш-Шайбани",
+        "page": "186",
+        "url": "https://turkistanilibrary.com/sites/default/files/elmewsuetul-muyessere-fi-tarih-islami.pdf#page=188"
+      },
+      {
+        "title": "Islamweb · Выступление ад-Даххака, 127 г. х.",
+        "url": "https://islamweb.net/ar/library/content/200/18699/"
+      },
+      {
+        "title": "Islamweb · Гибель ад-Даххака, 128 г. х.",
+        "url": "https://islamweb.net/ar/library/content/200/18706/"
+      }
+    ],
+    "dateNote": "Это отдельный деятель, не Шабиб ибн Язид. Даты уточнены по годовым разделам Islamweb: выступление в 127, гибель в 128 г. х.; указана также версия 129 г. х.",
+    "end": {
+      "hijri": "128 г. х.",
+      "gregorian": "ок. 745–746 гг."
+    }
+  },
+  {
     "id": "umayyad-ibrahim-sends-abu-muslim",
     "title": "Ибрахим направляет Абу Муслима в Хорасан",
     "description": "В 128 г. х. Ибрахим ибн Мухаммад направил Абу Муслима аль-Хорасани в Хорасан для руководства аббасидским призывом.",
