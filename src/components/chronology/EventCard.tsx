@@ -99,7 +99,12 @@ export function EventCard({ event, timeline = false }: { event: HistoricalEvent;
                 {event.end && <DateLabel date={event.end} label="Окончание" />}
               </> : <p className="event-card__undated">Дата не уточнена</p>}
             </div>
-            {event.description && <p className="event-modal__description">{event.description}</p>}
+            {event.description && event.description.split("\n\n").map((paragraph, index) => {
+              const heading = paragraph.match(/^\*\*(.+?)\*\*\s*/);
+              return <p className="event-modal__description" key={index}>
+                {heading ? <><strong>{heading[1]}</strong>{ " " }{paragraph.slice(heading[0].length)}</> : paragraph}
+              </p>;
+            })}
             {event.dateNote && <p className="event-modal__note">{event.dateNote}</p>}
             {participants.length > 0 && <section className="event-modal__participants">
               <h3>Участники</h3>
